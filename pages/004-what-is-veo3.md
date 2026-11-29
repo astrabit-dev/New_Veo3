@@ -1,5 +1,10 @@
 # Google Veo 3란 무엇인가
 
+> **2026년 11월 기준 추가** — 이 장은 Veo 3가 처음 나왔을 때의 설명입니다. 지금 Gemini 앱의 영상 생성은 Gemini Omni 1.2 Flash로 대체되었습니다. 모델의 개념과 강점은 이어지지만, 모델 이름·길이·가격은 117~118장을 기준으로 보세요.
+>
+> 참고한 공식 문서: Gemini 앱 Omni 개요 https://gemini.google/overview/video-generation/ · Gemini API Omni 가이드 https://aistudio.google.com/docs/omni
+
+
 > **텍스트를 영상으로, 상상을 현실로 변환하는 Google의 AI 엔진**
 
 ---

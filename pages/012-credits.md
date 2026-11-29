@@ -1,5 +1,10 @@
 # 크레딧 시스템 완전 이해
 
+> **2026년 11월 기준 추가** — Flow 안에서는 여전히 크레딧이 표시됩니다. 다만 Gemini API로 작업할 때는 720p 기준 초당 0.07달러, 영상 출력 100만 토큰당 12달러로 계산합니다. 이 장의 크레딧 감각은 "화면에서 쓸 때"의 기준으로 읽고, 자동화 단가 계산은 118장과 124장을 참고하세요.
+>
+> 참고한 공식 문서: Gemini API 가격 https://aistudio.google.com/docs/pricing · Google Blog Omni 1.2 Flash https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/
+
+
 > **1,000 크레딧을 가장 현명하게 사용하는 방법**
 
 ---
