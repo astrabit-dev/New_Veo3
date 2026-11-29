@@ -1,4 +1,4 @@
-# 요소 8: 색상 팔레트 (Color Palette)
+## 요소 8: 색상 팔레트 (Color Palette)
 
 > **색은 감정의 언어입니다**
 

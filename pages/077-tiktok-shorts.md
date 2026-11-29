@@ -1,5 +1,3 @@
-# 65. TikTok / YouTube Shorts 최적화
-
 ## TikTok과 YouTube Shorts의 공통점
 
 TikTok과 YouTube Shorts는 사실상 동일한 소비 방식을 가지고 있습니다:

@@ -1,5 +1,3 @@
-# 부록 D. Veo 3 최신 업데이트 추적 방법
-
 > **2026년 11월 기준 추가** — 지금 추적해야 할 1순위 문서는 Gemini API 릴리스 노트(https://aistudio.google.com/docs/changelog)와 Omni 가이드(https://aistudio.google.com/docs/omni)입니다. 이 책에서 확인한 공식 문서 전체 목록은 128장에 모았습니다.
 
 

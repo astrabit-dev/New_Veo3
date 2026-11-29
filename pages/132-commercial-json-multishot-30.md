@@ -1,5 +1,3 @@
-# 132. 커머셜 제품 광고 JSON·멀티샷 프롬프트 30선
-
 > **JSON은 모델에게 주는 명령서가 아니라, 내가 헷갈리지 않으려고 쓰는 설계도입니다. 설계도가 맞으면 프롬프트는 짧아집니다.**
 
 ---
@@ -69,7 +67,7 @@ Product shape and cap identical in every shot. No text, no logos, no hands excep
 
 ---
 
-# A. 제품 JSON 10종
+## A. 제품 JSON 10종
 
 각 항목은 **그대로 넣을 수 있는 최소 형태**입니다. 브랜드명·실제 로고는 넣지 않았습니다(129장 규칙 5).
 
@@ -188,7 +186,7 @@ Product shape and cap identical in every shot. No text, no logos, no hands excep
 
 ---
 
-# B. 멀티샷 FORMAT 10종
+## B. 멀티샷 FORMAT 10종
 
 ## B1. 6샷 15초 제품 광고 (기본형)
 
@@ -323,7 +321,7 @@ FORMAT: 12s / 4 shots / 9:16, hands-only demo, no face.
 
 ---
 
-# C. 훅·CTA JSON 조각 10종
+## C. 훅·CTA JSON 조각 10종
 
 샷 하나를 바꿀 때 쓰는 부품입니다. 위 JSON의 `shots` 배열에 끼워 넣으세요.
 

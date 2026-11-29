@@ -1,5 +1,3 @@
-# 131. 숏폼·릴스·유튜브 바이럴 프롬프트 30선
-
 > **숏폼은 예쁜 영상이 아니라 "멈추게 하는 1초"의 싸움입니다. 1초를 못 잡으면 나머지 14초는 없습니다.**
 
 ---
@@ -32,7 +30,7 @@ GitHub의 UGC 프롬프트 저장소가 정리한 구조는 6단계입니다.
 
 ---
 
-# A. 훅 — 첫 1~2초 (1~8)
+## A. 훅 — 첫 1~2초 (1~8)
 
 ## 1. 손이 먼저 들어오는 훅
 
@@ -116,7 +114,7 @@ SFX: paws, crash, and a small yelp. No dialogue, no text.
 
 ---
 
-# B. 공감 문제 (9~14)
+## B. 공감 문제 (9~14)
 
 ## 9. 아침의 혼란
 
@@ -180,7 +178,7 @@ SFX: room tone, a clock ticking. No dialogue.
 
 ---
 
-# C. 단순 데모와 증거 (15~20)
+## C. 단순 데모와 증거 (15~20)
 
 ## 15. 한 동작 데모
 
@@ -244,7 +242,7 @@ The display shows a short number. No dialogue, no other text.
 
 ---
 
-# D. CTA와 엔딩 (21~24)
+## D. CTA와 엔딩 (21~24)
 
 ## 21. 자연스러운 CTA
 
@@ -287,7 +285,7 @@ SFX: the same thud from the opening. No dialogue, no text.
 
 ---
 
-# E. 유튜브·롱폼 (25~30)
+## E. 유튜브·롱폼 (25~30)
 
 ## 25. 인트로 훅 (0~5초)
 

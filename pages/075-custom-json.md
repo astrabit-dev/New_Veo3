@@ -1,5 +1,3 @@
-# 64. 나만의 JSON 템플릿 만들기
-
 ## ChatGPT/Claude로 JSON 만들기
 
 JSON 프롬프트를 처음 만드는 것이 어렵게 느껴진다면, AI 어시스턴트를 활용해보세요. ChatGPT나 Claude에게 다음과 같이 요청하면 됩니다:

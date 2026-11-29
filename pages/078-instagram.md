@@ -1,5 +1,3 @@
-# 66. Instagram Reels 최적화
-
 ## Instagram 알고리즘의 특성
 
 Instagram Reels는 TikTok과 형식이 비슷하지만 알고리즘이 다르게 작동합니다:

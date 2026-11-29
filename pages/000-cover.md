@@ -1,4 +1,4 @@
-# 처음 시작하는 Gemini Omni
+## 처음 시작하는 Gemini Omni
 
 > **Veo 3.1에서 Omni 1.2 Flash까지, AI 영상 제작 완전 가이드**
 

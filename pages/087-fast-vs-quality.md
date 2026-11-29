@@ -1,4 +1,4 @@
-# 73. Fast Mode vs Veo 3.1 Lite vs High Quality 선택 기준
+## 73. Fast Mode vs Veo 3.1 Lite vs High Quality 선택 기준
 
 ## 세 가지 모드의 기본 특성
 

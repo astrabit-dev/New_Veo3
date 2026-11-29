@@ -1,5 +1,3 @@
-# 130. 시네마틱 카메라·조명 마스터 프롬프트 30선
-
 > **화면이 밋밋한 이유는 대개 두 가지입니다. 카메라가 아무 일도 안 하거나, 카메라가 두 가지 일을 동시에 하거나.**
 
 ---
@@ -30,7 +28,7 @@ tense mood, shallow depth of field. No text, no dialogue.
 
 ---
 
-# A. 카메라 무빙 (1~10)
+## A. 카메라 무빙 (1~10)
 
 ## 1. Slow dolly in — 깨달음
 
@@ -133,7 +131,7 @@ garden. Blue hour, wet reflections, no people looking at camera.
 
 ---
 
-# B. 앵글·렌즈·프레이밍 (11~18)
+## B. 앵글·렌즈·프레이밍 (11~18)
 
 ## 11. Low angle hero
 
@@ -215,7 +213,7 @@ No text, no dialogue.
 
 ---
 
-# C. 조명 (19~26)
+## C. 조명 (19~26)
 
 조명은 "밝다/어둡다"가 아니라 **방향·세기·무엇에 닿는가·무엇이 어두워지는가**로 씁니다. CyberJ0605 저장소의 압축 템플릿을 한국어로 옮기면 이 네 칸입니다.
 
@@ -309,7 +307,7 @@ menacing mood. No text, no dialogue.
 
 ---
 
-# D. 조합 마스터 (27~30)
+## D. 조합 마스터 (27~30)
 
 ## 27. 제품 히어로 + orbit
 

@@ -1,4 +1,4 @@
-# 63. 실전 예시 2 — Noir Bloom 향수 광고
+## 63. 실전 예시 2 — Noir Bloom 향수 광고
 
 ## Noir Bloom 브랜드 컨셉
 

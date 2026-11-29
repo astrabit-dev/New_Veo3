@@ -1,4 +1,4 @@
-# 62. 실전 예시 1 — Blaze Energy 에너지 드링크
+## 62. 실전 예시 1 — Blaze Energy 에너지 드링크
 
 ## Blaze Energy 브랜드 컨셉
 

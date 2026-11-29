@@ -1,5 +1,3 @@
-# 모델 선택 전략
-
 > **2026년 11월 기준 추가** — 아래 비교는 Veo 3.1 시절의 모드 구성입니다. 지금은 `gemini-omni-1.2-flash` 하나로 길이(3~15초)·해상도(360p~4K)·참조(6장)를 조절합니다. 새 기준의 선택 전략은 118장과 121장에 정리했습니다.
 >
 > 참고한 공식 문서: Gemini API Omni 가이드 https://aistudio.google.com/docs/omni · Google Cloud 영상 프롬프트 가이드 https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/video-gen-prompt-guide

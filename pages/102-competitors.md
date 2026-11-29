@@ -1,4 +1,4 @@
-# 86. 경쟁 도구 비교 — Sora·Runway·Kling·Pika·Luma·Wan·HailuoAI
+## 86. 경쟁 도구 비교 — Sora·Runway·Kling·Pika·Luma·Wan·HailuoAI
 
 ## AI 영상 생성 도구 비교
 
