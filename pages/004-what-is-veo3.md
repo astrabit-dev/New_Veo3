@@ -1,5 +1,3 @@
-# Google Veo 3란 무엇인가
-
 > **2026년 11월 기준 추가** — 이 장은 Veo 3가 처음 나왔을 때의 설명입니다. 지금 Gemini 앱의 영상 생성은 Gemini Omni 1.2 Flash로 대체되었습니다. 모델의 개념과 강점은 이어지지만, 모델 이름·길이·가격은 117~118장을 기준으로 보세요.
 >
 > 참고한 공식 문서: Gemini 앱 Omni 개요 https://gemini.google/overview/video-generation/ · Gemini API Omni 가이드 https://aistudio.google.com/docs/omni
@@ -14,6 +12,12 @@
 **Google Veo 3**는 텍스트 설명(프롬프트)을 입력하면 고품질 동영상을 자동으로 생성하는 Google DeepMind의 AI 영상 생성 모델입니다.
 
 2025년 5월 Google I/O 개발자 컨퍼런스에서 공식 발표된 Veo 3는 이전 버전(Veo 2)과 비교해 가장 큰 혁신으로 **오디오 통합 기능**을 도입했습니다. 영상 속 캐릭터가 실제로 말하고, 환경음이 자연스럽게 깔리며, 배경 음악까지 함께 생성됩니다.
+
+지금 Gemini API의 영상 생성은 후속 모델인 Gemini Omni Flash(`gemini-omni-1.2-flash`)가 맡고 있습니다. 문서 첫 화면만 봐도 Veo 3.1 미리보기가 종료되고 Omni로 넘어간 것을 확인할 수 있습니다.
+
+![Gemini API 영상 생성 문서](../assets/ss-01-video-docs.png)
+
+*2026년 11월 기준 Gemini API 문서입니다. 클립 생성과 대화형 편집은 Omni Flash가, 실시간 월드 생성은 Genie 4가 맡습니다.*
 
 ---
 

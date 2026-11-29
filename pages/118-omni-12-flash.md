@@ -1,5 +1,3 @@
-# 118. Gemini Omni 1.2 Flash 완전 해부 — 스펙·가격·한도
-
 > **새 모델을 이해하는 가장 빠른 길은 "무엇을 넣고, 무엇이 나오고, 얼마인가"를 표로 정리하는 것입니다.**
 
 ---
@@ -7,6 +5,12 @@
 ## 한 줄 정의
 
 Gemini Omni 1.2 Flash(`gemini-omni-1.2-flash`)는 텍스트, 이미지, 오디오, 영상을 입력으로 받아 **최대 15초의 영상과 네이티브 오디오를 동시에 생성**하고, 그 영상을 **대화로 이어서 편집·연장**할 수 있는 모델입니다. Google DeepMind는 이 모델을 "어떤 입력에서든 무엇이든 만들고 편집하는 모델을 향한 다음 단계"로 설명합니다.
+
+공식 문서에서 Omni 1.2 Flash가 내세우는 강점은 세 가지입니다. 네이티브 멀티모달 입력, 대화형 편집과 연장, 참조 이미지를 이용한 캐릭터 일관성입니다.
+
+![Gemini API 문서의 Gemini Omni Flash 개요](../assets/ss-03-omni-docs.png)
+
+*가장 아래 안내문은 2026년 12월 3일부터 모든 API 요청이 Omni 1.2 Flash로 자동 라우팅되고 1.2 요금이 적용된다는 내용입니다.*
 
 ## 스펙 표
 
@@ -25,7 +29,7 @@ Gemini Omni 1.2 Flash(`gemini-omni-1.2-flash`)는 텍스트, 이미지, 오디�
 | 해상도 | 360p, 720p(기본), 1080p, 4K — 1080p와 4K는 업스케일 |
 | 가격(720p) | 초당 0.07달러 |
 | 영상 출력 토큰 가격 | 100만 토큰당 12달러 |
-| 사용 가능 지점 | Gemini 앱, Google Flow, Google Vids, AI Studio, Vertex AI, Gemini API, Google Ads |
+| 사용 가능 지점 | Gemini 앱, Google Flow, Google Vids, AI Studio, Vertex AI, Gemini API, Google Ads, YouTube, Google Workspace, Gemini Enterprise |
 
 ## 가격을 감각으로 바꾸기
 
