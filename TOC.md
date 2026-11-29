@@ -1,6 +1,7 @@
 # 목차
 
 * [00. 표지 및 서문](pages/000-cover.md)
+* [00b. 2026년 11월판 개정 안내](pages/000b-2026-11-revision.md)
 * [01. 이 책을 읽는 방법](pages/001-how-to-read.md)
 
 * [PART 01. Google Veo 3 기초 이해](pages/002-part1-intro.md)
@@ -141,6 +142,20 @@
   * [93. ASMR·힐링 프롬프트 20선](pages/110-asmr-prompts.md)
   * [94. 광고·마케팅 프롬프트 20선](pages/111-ad-prompts.md)
   * [95. 다큐·자연 프롬프트 20선](pages/112-documentary-prompts.md)
+
+* [PART 19. Gemini Omni 1.2 Flash — 2026년 11월 최신판](pages/117-2026-11-whats-changed.md)
+  * [117. 2026년 11월 변경 총정리 — Veo에서 Gemini Omni로](pages/117-2026-11-whats-changed.md)
+  * [118. Gemini Omni 1.2 Flash 완전 해부 — 스펙·가격·한도](pages/118-omni-12-flash.md)
+  * [119. Gemini Omni 프롬프트 공식 — 공식 가이드의 6요소](pages/119-omni-prompt-formula.md)
+  * [120. 대화형 편집 — 다시 만들지 않고 고치는 법](pages/120-conversational-editing.md)
+  * [121. 길이 제어·연장·첫 프레임/끝 프레임 보간](pages/121-duration-extend-interpolation.md)
+  * [122. 참조 이미지 6장으로 캐릭터·제품 일관성 잡기](pages/122-reference-images-6.md)
+  * [123. 오디오·대사·화면 속 글자 프롬프트](pages/123-audio-text-prompts.md)
+  * [124. API로 Omni 쓰기 — Python 실전 코드](pages/124-omni-api-python.md)
+  * [125. 어디서 무엇을 쓸까 — Gemini 앱·Flow·Vids·AI Studio·Ads](pages/125-where-to-use-omni.md)
+  * [126. 실전 프롬프트 템플릿 30선 (2026년 11월판)](pages/126-omni-prompt-templates-30.md)
+  * [127. Veo 3.1 → Gemini Omni 마이그레이션 체크리스트](pages/127-veo-to-omni-migration.md)
+  * [128. 공식 문서·프롬프팅 가이드 총람](pages/128-official-sources.md)
 
 * [부록 A. 프롬프트 원소 치트 시트](pages/113-cheatsheet.md)
 * [부록 B. 카메라 용어 사전](pages/114-glossary.md)
