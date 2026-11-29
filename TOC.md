@@ -157,6 +157,14 @@
   * [127. Veo 3.1 → Gemini Omni 마이그레이션 체크리스트](pages/127-veo-to-omni-migration.md)
   * [128. 공식 문서·프롬프팅 가이드 총람](pages/128-official-sources.md)
 
+* [PART 20. GitHub 오픈소스 프롬프트 대백과 — 2026년 11월 보강](pages/129-github-prompt-ecosystem.md)
+  * [129. GitHub 오픈소스 프롬프트 지도 — 21개 저장소](pages/129-github-prompt-ecosystem.md)
+  * [130. 시네마틱 카메라·조명 마스터 프롬프트 30선](pages/130-cinematic-camera-lighting-30.md)
+  * [131. 숏폼·릴스·유튜브 바이럴 프롬프트 30선](pages/131-shorts-viral-prompts-30.md)
+  * [132. 커머셜 제품 광고 JSON·멀티샷 프롬프트 30선](pages/132-commercial-json-multishot-30.md)
+  * [133. Omni 오디오·대사·효과음 동시 제어 워크플로우](pages/133-omni-audio-workflow.md)
+  * [134. 프롬프트 검수 40문항과 실패 진단표](pages/134-prompt-review-checklist.md)
+
 * [부록 A. 프롬프트 원소 치트 시트](pages/113-cheatsheet.md)
 * [부록 B. 카메라 용어 사전](pages/114-glossary.md)
 * [부록 C. 유용한 링크 & 커뮤니티](pages/115-resources.md)
