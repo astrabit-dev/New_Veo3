@@ -143,7 +143,7 @@
   * [94. 광고·마케팅 프롬프트 20선](pages/111-ad-prompts.md)
   * [95. 다큐·자연 프롬프트 20선](pages/112-documentary-prompts.md)
 
-* [PART 19. Gemini Omni 1.2 Flash — 2026년 11월 최신판](pages/117-2026-11-whats-changed.md)
+* [PART 19. Gemini Omni 1.2 Flash — 2026년 11월 최신판](pages/117-0-part19-intro.md)
   * [117. 2026년 11월 변경 총정리 — Veo에서 Gemini Omni로](pages/117-2026-11-whats-changed.md)
   * [118. Gemini Omni 1.2 Flash 완전 해부 — 스펙·가격·한도](pages/118-omni-12-flash.md)
   * [119. Gemini Omni 프롬프트 공식 — 공식 가이드의 6요소](pages/119-omni-prompt-formula.md)
@@ -157,7 +157,7 @@
   * [127. Veo 3.1 → Gemini Omni 마이그레이션 체크리스트](pages/127-veo-to-omni-migration.md)
   * [128. 공식 문서·프롬프팅 가이드 총람](pages/128-official-sources.md)
 
-* [PART 20. GitHub 오픈소스 프롬프트 대백과 — 2026년 11월 보강](pages/129-github-prompt-ecosystem.md)
+* [PART 20. GitHub 오픈소스 프롬프트 대백과 — 2026년 11월 보강](pages/129-0-part20-intro.md)
   * [129. GitHub 오픈소스 프롬프트 지도 — 21개 저장소](pages/129-github-prompt-ecosystem.md)
   * [130. 시네마틱 카메라·조명 마스터 프롬프트 30선](pages/130-cinematic-camera-lighting-30.md)
   * [131. 숏폼·릴스·유튜브 바이럴 프롬프트 30선](pages/131-shorts-viral-prompts-30.md)
@@ -172,4 +172,4 @@
 * [부록 E. 외부 편집 툴 연동 워크플로우 — Veo 3 → CapCut](pages/116c-editing-workflow.md)
 * [부록 F. 한국어 전용 고급 프롬프트 패턴](pages/appendix-f-korean-patterns.md)
 * [부록 G. 빠른 참조 치트 시트 (인쇄용)](pages/appendix-g-quickref.md)
-* [마치며](pages/116-closing.md)
+* [에필로그: 마치며](pages/116-closing.md)
