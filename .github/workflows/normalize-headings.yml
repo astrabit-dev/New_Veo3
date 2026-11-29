@@ -1,20 +1,19 @@
 name: wikidocs-ebook-normalize
 on:
   workflow_dispatch:
-  permissions:
-    contents: write
-    jobs:
-      normalize:
-          runs-on: ubuntu-latest
-              steps:
-                    - uses: actions/checkout@v4
-                          - name: Normalize page headings
-                                  run: python3 normalize_headings.py
-                                        - name: Commit and push
-                                                run: |
-                                                          git config user.name AI_Innovation_Studio
-                                                                    git config user.email leemanrank@gmail.com
-                                                                              git add -A
-                                                                                        git commit -m "19471 v2.2: 본문 첫 줄 제목 헤딩 정리 (전자책 검증 규격)" || echo "no changes"
-                                                                                                  git push
-                                                                                                  
+permissions:
+  contents: write
+jobs:
+  normalize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Normalize page headings
+        run: python3 normalize_headings.py
+      - name: Commit and push
+        run: |
+          git config user.name AI_Innovation_Studio
+          git config user.email leemanrank@gmail.com
+          git add -A
+          git commit -m "19471 v2.2: 본문 첫 줄 제목 헤딩 정리 (전자책 검증 규격)" || echo "no changes"
+          git push
