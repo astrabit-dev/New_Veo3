@@ -42,7 +42,7 @@ film noir style, camera slowly tracking from the side.
 영화 제작 용어(Dolly shot, Dutch angle, Rack focus 등)는 영어가 AI의 학습 데이터에 훨씬 많이 포함되어 있습니다.
 
 ```
-✅ 영어로 더 정확하게 전달되는 용어들:
+영어로 더 정확하게 전달되는 용어들:
 dolly shot, tracking shot, crane shot
 Dutch angle, bird's eye view, worm's eye view
 rack focus, shallow depth of field

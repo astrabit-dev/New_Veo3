@@ -41,7 +41,7 @@ No music. No dialogue.
 공식 문서의 권고는 단순합니다. **오디오는 별도 문장으로.** 영상 묘사 안에 섞으면 시각 요소로 오해합니다.
 
 ```
-✗ A woman walking in the rain with soft piano music
+X A woman walking in the rain with soft piano music
 ○ A woman walks through rain on a narrow street, seen from a low angle.
    SFX: rain on fabric and shallow puddles. Music: soft piano, slow.
 ```

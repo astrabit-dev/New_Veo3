@@ -85,7 +85,7 @@ distant owl, the humming resonance of the magical blade]
 **완성 프롬프트:**
 ```
 Bigfoot standing in the middle of Times Square at night,
-wearing an oversized tourist hoodie and a "I ♥ NY" hat,
+wearing an oversized tourist hoodie and a "I Heart NY" hat,
 trying to take a selfie with a tiny smartphone,
 arms not quite long enough to get a good angle,
 over the shoulder shot showing Bigfoot struggling with the phone
