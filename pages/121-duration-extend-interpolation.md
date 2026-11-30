@@ -97,5 +97,5 @@ Omni만으로는 30초가 한계입니다. 그 이상은 두 가지 방법을 �
 
 - Gemini API — Generate and edit videos with Gemini Omni Flash (duration, extension, interpolation, limitations): https://aistudio.google.com/docs/omni
 - Gemini API — Gemini Omni Flash prompt guide, "Prompts for extending a video": https://aistudio.google.com/docs/omni
-- Google Blog — Gemini Omni 1.2 Flash (15-second clips): https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/
+- Google Blog — Gemini Omni 1.2 Flash (15-second clips): [Google Blog — Gemini Omni 1.2 Flash 소개](https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/)
 - Gemini API 릴리스 노트 — 2026-08-27 영상 연장·보간·해상도 항목: https://aistudio.google.com/docs/changelog

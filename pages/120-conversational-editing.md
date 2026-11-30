@@ -85,4 +85,4 @@ Omni는 편집을 거듭해도 이전 결과를 유지합니다. 이 성질을 �
 
 - Gemini API — Gemini Omni Flash prompt guide, "Prompts for editing": https://aistudio.google.com/docs/omni
 - Google DeepMind — Edit through natural conversation / Edit iteratively: https://deepmind.google/models/gemini-omni/prompt-guide/
-- Google Blog — Gemini Omni 1.2 Flash (multi-turn conversational editing): https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/
+- Google Blog — Gemini Omni 1.2 Flash (multi-turn conversational editing): [Google Blog — Gemini Omni 1.2 Flash 소개](https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/)

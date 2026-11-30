@@ -50,8 +50,8 @@ Flow 안에서는 여전히 크레딧이 보이지만, API로 넘어가면 초�
 
 ### 참고한 공식 문서
 
-- Google Blog — Gemini Omni 1.2 Flash 발표: https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/
-- Google Blog — Introducing Gemini Omni (2026-05-19): https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni/
+- Google Blog — Gemini Omni 1.2 Flash 발표: [Google Blog — Gemini Omni 1.2 Flash 소개](https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/)
+- Google Blog — Introducing Gemini Omni (2026-05-19): [Google Blog — Gemini Omni 모델 소개](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni/)
 - Gemini API 릴리스 노트 — 2026년 8월 27일, 11월 5일 항목: https://aistudio.google.com/docs/changelog
 - Gemini API — Generate videos with Veo 3.1 (Veo 3.1 프리뷰 종료 공지): https://aistudio.google.com/docs/veo
 - Gemini 앱 — Gemini Omni 개요(Veo 대체 안내): https://gemini.google/overview/video-generation/

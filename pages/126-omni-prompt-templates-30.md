@@ -249,6 +249,6 @@ Make the background a quiet snowy street at night. Keep everything else the same
 
 ### 참고한 공식 문서
 
-- Google Cloud — Video generation prompt guide: https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/video-gen-prompt-guide
+- Google Cloud — Video generation prompt guide: [Google Cloud — 영상 생성 프롬프트 가이드](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/video-gen-prompt-guide)
 - Gemini API — Gemini Omni Flash prompt guide (단일 장면·텍스트·시간 지정 예시): https://aistudio.google.com/docs/omni
 - Google DeepMind — Gemini Omni prompt guide: https://deepmind.google/models/gemini-omni/prompt-guide/

@@ -212,4 +212,4 @@ Google Cloud 문서는 `generation_config.seed`로 재현 가능한 결과를 �
 - Gemini API — Generate and edit videos with Gemini Omni Flash (Python/REST 예제, response_format, task): https://aistudio.google.com/docs/omni
 - Gemini API — Interactions 개요: https://aistudio.google.com/docs/interactions-overview
 - Gemini API — 가격: https://aistudio.google.com/docs/pricing#gemini-omni-1.2-flash
-- Google Cloud — Generate videos from references (seed, labels): https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/generate-videos-from-references
+- Google Cloud — Generate videos from references (seed, labels): [Google Cloud — 참조 이미지로 영상 생성](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/generate-videos-from-references)

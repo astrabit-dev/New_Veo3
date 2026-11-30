@@ -89,5 +89,5 @@ there's a car with the number plate: "OMNI1.2".
 ### 참고한 공식 문서
 
 - Gemini API — Gemini Omni Flash prompt guide (Prompting the audio, Text in videos, Timing events): https://aistudio.google.com/docs/omni
-- Google Cloud — Video generation prompt guide, Audio 항목: https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/video-gen-prompt-guide
+- Google Cloud — Video generation prompt guide, Audio 항목: [Google Cloud — 영상 생성 프롬프트 가이드](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/video-gen-prompt-guide)
 - Gemini API — Generate and edit videos with Gemini Omni Flash (입력 오디오·영상 지원): https://aistudio.google.com/docs/omni

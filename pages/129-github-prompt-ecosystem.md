@@ -113,7 +113,7 @@ Google 공식 문서는 "이렇게 쓰면 됩니다"를 알려줍니다. 반면 
 - Gemini API — Gemini Omni Flash 가이드: https://aistudio.google.com/docs/omni
 - Gemini API — Prompt design strategies: https://ai.google.dev/gemini-api/docs/prompting-strategies
 - Google DeepMind — Gemini Omni 프롬프트 가이드: https://deepmind.google/models/gemini-omni/prompt-guide/
-- Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt: https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt
+- Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt: [GitHub — awesome-gemini-omni-1.2-flash](https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt)
 - pyang5166/gbro-collage-broll: https://github.com/pyang5166/gbro-collage-broll
 - GoogleCloudPlatform/genmedia-creative-studio: https://github.com/GoogleCloudPlatform/genmedia-creative-studio
 - Rylaispirit/cinematic-video-prompt-skill: https://github.com/Rylaispirit/cinematic-video-prompt-skill

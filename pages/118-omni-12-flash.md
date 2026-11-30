@@ -77,9 +77,9 @@ Google이 공식 발표에서 직접 밝힌 개발 중 영역입니다.
 
 ### 참고한 공식 문서
 
-- Google Blog — Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips (2026-11-05): https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/
+- Google Blog — Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips (2026-11-05): [Google Blog — Gemini Omni 1.2 Flash 소개](https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/)
 - Google DeepMind — Gemini Omni 1.2 Flash 모델 카드: https://deepmind.google/models/model-cards/gemini-omni-1-2-flash/
 - Gemini API — Generate and edit videos with Gemini Omni Flash (스펙·파라미터·가격): https://aistudio.google.com/docs/omni
 - Gemini API — Video generation 개요: https://aistudio.google.com/docs/video
 - Gemini API 릴리스 노트: https://aistudio.google.com/docs/changelog
-- Google Cloud — Generate videos from references: https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/generate-videos-from-references
+- Google Cloud — Generate videos from references: [Google Cloud — 참조 이미지로 영상 생성](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/generate-videos-from-references)

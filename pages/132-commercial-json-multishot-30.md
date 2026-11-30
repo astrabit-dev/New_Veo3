@@ -387,8 +387,8 @@ Omni의 참조 상한은 6장입니다(122장). 광고에서는 이렇게 나눕
 ### 참고한 공식 문서 및 GitHub 오픈소스 출처
 
 - Gemini API — Gemini Omni Flash 가이드(참조 이미지·길이·가격): https://aistudio.google.com/docs/omni
-- Google Cloud — Generate videos from references: https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/generate-videos-from-references
+- Google Cloud — Generate videos from references: [Google Cloud — 참조 이미지로 영상 생성](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/generate-videos-from-references)
 - sarpstar/seedance2.0-rehber — 멀티샷 FORMAT 템플릿, 샷 수·길이 실측표, 텍스트 실패(MIT): https://github.com/sarpstar/seedance2.0-rehber
-- Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt — Omni 스토리보드·3x3 분할·리스트형 사례: https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt
+- Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt — Omni 스토리보드·3x3 분할·리스트형 사례: [GitHub — awesome-gemini-omni-1.2-flash](https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt)
 - pyang5166/gbro-collage-broll — 첫/끝 프레임 조립 애니메이션, 9:16 5초 무음 규격(MIT): https://github.com/pyang5166/gbro-collage-broll
 - aicontentskills/ai-video-storyboard-skill — 시각 언어 고정과 후반 체크리스트: https://github.com/aicontentskills/ai-video-storyboard-skill

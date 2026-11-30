@@ -408,7 +408,7 @@ No text, no dialogue.
 ### 참고한 공식 문서 및 GitHub 오픈소스 출처
 
 - Google DeepMind — Gemini Omni 프롬프트 가이드(프레이밍·스타일·조명): https://deepmind.google/models/gemini-omni/prompt-guide/
-- Google Cloud — Video generation prompt guide(네거티브는 명사 나열): https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/video-gen-prompt-guide
+- Google Cloud — Video generation prompt guide(네거티브는 명사 나열): [Google Cloud — 영상 생성 프롬프트 가이드](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/video-gen-prompt-guide)
 - Rylaispirit/cinematic-video-prompt-skill — 샷·무빙·조명 표, 실전 실패 교훈 11개(MIT): https://github.com/Rylaispirit/cinematic-video-prompt-skill
 - CyberJ0605/cinematic-video-prompt-engineer-skill — 조명 프롬프트 템플릿, 조명 실패 목록, 9:16 적응(MIT): https://github.com/CyberJ0605/cinematic-video-prompt-engineer-skill
 - ai9app/AI-Cinematic-Prompt-Director — 무빙 50·샷 50·조명 50 목록(MIT): https://github.com/ai9app/AI-Cinematic-Prompt-Director

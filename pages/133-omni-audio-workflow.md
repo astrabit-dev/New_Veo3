@@ -296,6 +296,6 @@ Nothing else changes.
 
 - Gemini API — Gemini Omni Flash 가이드(오디오 문장 분리 권고, 편집): https://aistudio.google.com/docs/omni
 - Google DeepMind — Gemini Omni 프롬프트 가이드: https://deepmind.google/models/gemini-omni/prompt-guide/
-- Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt — 오디오 동기 사례(동물 소리·건물 조명·새 떼), 프롬프트 보존 팁: https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt
+- Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt — 오디오 동기 사례(동물 소리·건물 조명·새 떼), 프롬프트 보존 팁: [GitHub — awesome-gemini-omni-1.2-flash](https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt)
 - CyberJ0605/cinematic-video-prompt-engineer-skill — 사운드 재맥락화, 타이밍 설계(MIT): https://github.com/CyberJ0605/cinematic-video-prompt-engineer-skill
 - pyang5166/gbro-collage-broll — 무음 B-롤 규격(9:16, 5초, 24fps, silent): https://github.com/pyang5166/gbro-collage-broll

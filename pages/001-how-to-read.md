@@ -140,7 +140,7 @@ her face, wide cinematic shot, her coat billowing in the wind.
 1. **Google 계정** — Gmail 계정이면 충분합니다.
 2. **크롬 브라우저** — Google Flow는 크롬에서 가장 잘 작동합니다.
 3. **메모장이나 노션** — 마음에 드는 프롬프트를 저장해두는 용도
-4. **Google Flow 무료 체험** — [labs.google/flow](https://labs.google/flow) 에서 30일 무료 시작
+4. **Google Flow 계정** — [labs.google/flow](https://labs.google/flow) 에서 카드 등록 없이 하루 50크레딧으로 시작
 
 ## 자주 묻는 질문
 

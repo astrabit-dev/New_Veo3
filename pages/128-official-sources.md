@@ -4,8 +4,8 @@
 
 | 문서 | 무엇을 확인할 수 있나 | 주소 |
 | --- | --- | --- |
-| Google Blog — Gemini Omni 1.2 Flash | 15초·대화형 편집·가격 인하 발표 원문 | https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/ |
-| Google Blog — Introducing Gemini Omni | Omni의 개념과 출시 배경 | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni/ |
+| Google Blog — Gemini Omni 1.2 Flash | 15초·대화형 편집·가격 인하 발표 원문 | [Google Blog — Gemini Omni 1.2 Flash 소개](https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/) |
+| Google Blog — Introducing Gemini Omni | Omni의 개념과 출시 배경 | [Google Blog — Gemini Omni 모델 소개](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni/) |
 | Gemini API — Gemini Omni Flash 가이드 | 파라미터·예제 코드·프롬프트 팁 | https://aistudio.google.com/docs/omni |
 | Gemini API — Video generation 개요 | 영상 생성 기능 전체 지도 | https://aistudio.google.com/docs/video |
 | Gemini API — Veo 3.1 가이드 | Veo 계열 현황과 종료 일정 | https://aistudio.google.com/docs/veo |
@@ -15,8 +15,8 @@
 | Google DeepMind — Gemini Omni 모델 페이지 | 모델 개요 | https://deepmind.google/models/gemini-omni/ |
 | Google DeepMind — Gemini Omni 프롬프트 가이드 | 프레이밍·스타일·조명·장소·행동 | https://deepmind.google/models/gemini-omni/prompt-guide/ |
 | Google DeepMind — 모델 카드 | 한계·안전 정책 | https://deepmind.google/models/model-cards/gemini-omni-1-2-flash/ |
-| Google Cloud — Video generation prompt guide | 프롬프트 6요소 해부 | https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/video-gen-prompt-guide |
-| Google Cloud — Generate videos from references | 참조 이미지·영상 지원 범위 | https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/generate-videos-from-references |
+| Google Cloud — Video generation prompt guide | 프롬프트 6요소 해부 | [Google Cloud — 영상 생성 프롬프트 가이드](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/video-gen-prompt-guide) |
+| Google Cloud — Generate videos from references | 참조 이미지·영상 지원 범위 | [Google Cloud — 참조 이미지로 영상 생성](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/generate-videos-from-references) |
 | Gemini 앱 — Omni 개요 | Veo 대체 안내, 구독 등급별 기능 | https://gemini.google/overview/video-generation/ |
 
 ## GitHub 오픈소스 — 실패 기록과 어휘 사전

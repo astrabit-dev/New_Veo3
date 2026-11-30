@@ -68,7 +68,7 @@ Vids는 문서·발표 자료와 함께 쓰는 업무용 영상 도구입니다.
 
 ### 참고한 공식 문서
 
-- Google Blog — Gemini Omni 1.2 Flash (Gemini 앱·Flow·Vids·Ads 배포 안내): https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/
+- Google Blog — Gemini Omni 1.2 Flash (Gemini 앱·Flow·Vids·Ads 배포 안내): [Google Blog — Gemini Omni 1.2 Flash 소개](https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/)
 - Google DeepMind — Gemini Omni 1.2 Flash 모델 카드 (배포 채널 목록): https://deepmind.google/models/model-cards/gemini-omni-1-2-flash/
 - Gemini 앱 — Gemini Omni 개요: https://gemini.google/overview/video-generation/
 - Gemini API — 가격: https://aistudio.google.com/docs/pricing

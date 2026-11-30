@@ -111,4 +111,4 @@ A. Flow 안에서는 여전히 크레딧입니다. API는 초당·토큰 가격�
 - Gemini API — Generate videos with Veo 3.1 (프리뷰 종료 및 마이그레이션 안내): https://aistudio.google.com/docs/veo
 - Gemini API — Generate and edit videos with Gemini Omni Flash: https://aistudio.google.com/docs/omni
 - Gemini API 릴리스 노트 (2026-08-27, 2026-11-05): https://aistudio.google.com/docs/changelog
-- Google Cloud — Generate videos from references (Veo·Omni 지원 모델): https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/generate-videos-from-references
+- Google Cloud — Generate videos from references (Veo·Omni 지원 모델): [Google Cloud — 참조 이미지로 영상 생성](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/generate-videos-from-references)

@@ -114,7 +114,7 @@ Omni는 장면 묘사뿐 아니라 **연출 태도**도 지시받습니다. 공�
 
 ### 참고한 공식 문서
 
-- Google Cloud — Video generation prompt guide (프롬프트 해부: 주체·행동·장면·스타일·오디오·네거티브): https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/video-gen-prompt-guide
+- Google Cloud — Video generation prompt guide (프롬프트 해부: 주체·행동·장면·스타일·오디오·네거티브): [Google Cloud — 영상 생성 프롬프트 가이드](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/video-gen-prompt-guide)
 - Google DeepMind — How to create effective prompts with Gemini Omni: https://deepmind.google/models/gemini-omni/prompt-guide/
 - Gemini API — Gemini Omni Flash prompt guide(단일 장면·네거티브·오디오·시간 지정·메타 프롬프팅): https://aistudio.google.com/docs/omni
 - Gemini API — Prompt design strategies: https://ai.google.dev/gemini-api/docs/prompting-strategies

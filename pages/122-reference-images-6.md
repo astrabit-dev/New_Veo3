@@ -75,5 +75,5 @@ Veo 3.1 시절에는 참조 이미지가 최대 3장이었습니다. Omni 1.2 Fl
 ### 참고한 공식 문서
 
 - Gemini API — Subject reference / Image to video (최대 6장, 캐릭터당 3장): https://aistudio.google.com/docs/omni
-- Google Cloud — Generate videos from references (Gemini Omni 참조 이미지·영상 지원 범위): https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/generate-videos-from-references
-- Google Blog — Gemini Omni 1.2 Flash (reference adherence 개선): https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/
+- Google Cloud — Generate videos from references (Gemini Omni 참조 이미지·영상 지원 범위): [Google Cloud — 참조 이미지로 영상 생성](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/generate-videos-from-references)
+- Google Blog — Gemini Omni 1.2 Flash (reference adherence 개선): [Google Blog — Gemini Omni 1.2 Flash 소개](https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/)

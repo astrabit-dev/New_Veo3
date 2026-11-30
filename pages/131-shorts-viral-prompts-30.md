@@ -384,4 +384,4 @@ Visual theme for every shot: warm cream and espresso palette, soft window light,
 - CyberJ0605/cinematic-video-prompt-engineer-skill — 9:16 적응 시스템(구도·무빙·실패 점검): https://github.com/CyberJ0605/cinematic-video-prompt-engineer-skill
 - rediumvex/ai-video-generator-claude — 숏폼 훅 중심 프롬프트 스킬(MIT): https://github.com/rediumvex/ai-video-generator-claude
 - Gemini API — Gemini Omni Flash 가이드(길이·화면비·오디오): https://aistudio.google.com/docs/omni
-- Google Blog — Gemini Omni 1.2 Flash 발표: https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/
+- Google Blog — Gemini Omni 1.2 Flash 발표: [Google Blog — Gemini Omni 1.2 Flash 소개](https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/)
