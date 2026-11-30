@@ -14,10 +14,10 @@
 
 * [PART 02. Veo 3 접속 및 시작하기](pages/008-part2-intro.md)
   * [07. 접속 방법 — Gemini vs Google Flow](pages/009-access-methods.md)
-  * [08. Google Flow 30일 무료 시작 가이드](pages/010-flow-setup.md)
+  * [08. Google Flow 무료로 시작하기 — 카드 없이 하루 50크레딧](pages/010-flow-setup.md)
   * [09. Flow 인터페이스 완전 해설](pages/011-interface.md)
   * [10. 크레딧 시스템 이해하기](pages/012-credits.md)
-  * [11. 첫 번째 영상 만들기 — 단계별 실습](pages/013-first-video.md)
+  * [11. 첫 번째 영상 만들기 — Lite 10 + Omni 24크레딧](pages/013-first-video.md)
   * [11b. 모바일 워크플로우 — Google Flow + CapCut](pages/013b-mobile-workflow.md)
 
 * [PART 03. Google Flow 마스터하기](pages/014-part3-intro.md)
