@@ -1,7 +1,5 @@
 > **실제 여행 없이 세계 어디든 — Veo 3로 만드는 여행 콘텐츠**
 
----
-
 ## 여행 브이로그가 강력한 이유
 
 여행 영상은 YouTube·TikTok·Instagram에서 가장 지속적으로 높은 조회수를 기록하는 장르입니다.
@@ -12,8 +10,6 @@
 
 Veo 3로는 실제로 가지 않고도 세계 어느 도시, 어느 계절의 영상이든 생성할 수 있습니다. 세계 관광지에 대한 AI 학습 데이터가 풍부하기 때문입니다.
 
----
-
 ## 여행 브이로그 구성 공식
 
 ```
@@ -22,8 +18,6 @@ Veo 3로는 실제로 가지 않고도 세계 어느 도시, 어느 계절의 �
 ```
 
 **핵심 원칙:** 여행 영상은 **장소감(Sense of Place)**이 생명입니다. 도시·건물·날씨를 최대한 구체적으로 묘사하세요.
-
----
 
 ## 도시별 여행 브이로그 템플릿
 
@@ -67,8 +61,6 @@ Tokyo nightlife cinematic aesthetic.
 [Audio: distant music from bars, laughter, urban night ambience]
 ```
 
----
-
 ### 템플릿 2 — 파리 (프랑스)
 
 **컨셉:** 봄 파리, 감성 산책
@@ -93,8 +85,6 @@ medium shot at street level, bokeh on background,
 soft overcast Paris morning light, warm and nostalgic.
 [Audio: her soft footsteps on cobblestone, café sounds, French ambient]
 ```
-
----
 
 ### 템플릿 3 — 뉴욕 (미국)
 
@@ -121,8 +111,6 @@ medium shot, slow zoom out revealing the full bridge and skyline,
 cinematic NYC skyline golden hour.
 [Audio: bridge wind, distant boat horn, city hum]
 ```
-
----
 
 ### 템플릿 4 — 교토 (일본)
 
@@ -152,8 +140,6 @@ Kyoto traditional aesthetic, cinematic evening light.
         lanterns glowing sound]
 ```
 
----
-
 ### 템플릿 5 — 발리 (인도네시아)
 
 **컨셉:** 열대 힐링 여행
@@ -181,8 +167,6 @@ Bali sunset cinematic.
 [Audio: ocean waves, distant distant surf, gentle evening breeze]
 ```
 
----
-
 ## 여행 B-롤 샷 모음
 
 여행 브이로그에는 메인 캐릭터 없이 장소를 담는 **B-롤(B-Roll)** 샷이 필수입니다. 아래 템플릿을 클립 사이에 삽입하면 완성도가 올라갑니다.
@@ -209,8 +193,6 @@ time-lapse aesthetic, no people, pure atmosphere.
 [Audio: ambient nature / city sounds at that time of day]
 ```
 
----
-
 ## 여행 브이로그 편집 팁
 
 ```
@@ -228,8 +210,6 @@ time-lapse aesthetic, no people, pure atmosphere.
 - 동남아 여행: "tropical ambient, light percussion, relaxing"
 - 뉴욕: "jazz piano, upbeat urban, cinematic city feel"
 ```
-
----
 
 ## 자주 묻는 질문
 

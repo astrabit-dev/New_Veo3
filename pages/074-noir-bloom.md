@@ -11,8 +11,6 @@ Noir Bloom은 **어둠과 꽃의 대조**를 테마로 하는 가상의 고급 �
 
 에너지 드링크 광고가 전기적이고 강력한 느낌이었다면, 향수 광고는 완전히 반대로 **부드럽고 신비로우며 관능적**이어야 합니다. 같은 JSON 구조를 사용하지만 각 필드의 내용이 얼마나 달라지는지 비교해보세요.
 
----
-
 ## 완전한 JSON 프롬프트
 
 ```json
@@ -52,27 +50,27 @@ Noir Bloom은 **어둠과 꽃의 대조**를 테마로 하는 가상의 고급 �
 }
 ```
 
----
-
 ## 각 필드 선택 이유
 
 ### `description` — 불완전한 아름다움
+
 "slightly irregular organic shape — not perfectly symmetric, as if sculpted by hand" — 완벽한 대칭이 아닌 수공예 느낌의 형태를 지정했습니다. 이는 브랜드의 아르티장(artisan) 정체성을 전달하고, 대량 생산 제품과 차별화합니다.
 
 "a single dried black rose petal sealed inside the glass" — 병 안에 장미 꽃잎이 보존되어 있다는 스토리텔링 디테일은 향수에 깊이와 미스터리를 더합니다.
 
 ### `style` — 구체적인 레퍼런스 브랜드
+
 "Yves Saint Laurent Black Opium or Dior Poison aesthetic"처럼 실제 향수 브랜드의 광고 스타일을 레퍼런스로 사용하면 VEO 3가 업계의 시각적 언어를 참조할 수 있습니다.
 
 ### `lighting` — 드라마 없는 드라마
+
 에너지 드링크에서는 "lightning flashes"로 극적 조명을 썼지만, 향수에서는 "no harsh highlights, all light is soft and wrapped"로 완전히 반대 접근을 합니다. 같은 '극적임'이지만 방법이 다릅니다.
 
 "occasional candle flicker from off-screen" — 실제 촬영처럼 화면 밖 요소가 화면 안에 영향을 미치는 디테일은 영상에 생동감을 줍니다.
 
 ### `motion` — 제품은 정지, 환경이 움직임
-"the bottle remains perfectly still — all motion comes from the environment" — 이것이 고급 향수 광고의 핵심 기법입니다. 제품 자체는 움직이지 않고, 꽃잎, 연기, 파티클만 조용히 움직입니다. 안정감과 고급감을 동시에 전달합니다.
 
----
+"the bottle remains perfectly still — all motion comes from the environment" — 이것이 고급 향수 광고의 핵심 기법입니다. 제품 자체는 움직이지 않고, 꽃잎, 연기, 파티클만 조용히 움직입니다. 안정감과 고급감을 동시에 전달합니다.
 
 ## 예상 결과 묘사
 
@@ -83,8 +81,6 @@ Noir Bloom은 **어둠과 꽃의 대조**를 테마로 하는 가상의 고급 �
 **5-7초**: 낮은 각도에서 병을 올려다보는 샷. 크리스탈 마개에서 무지개 빛이 퍼짐. 증기가 천천히 위로 올라감.
 
 **7-8초**: 크리스탈 마개의 클로즈업. 빛이 분산되어 색이 가득. "NOIR BLOOM" 텍스트. 천천히 암전.
-
----
 
 ## Blaze Energy vs Noir Bloom 비교
 

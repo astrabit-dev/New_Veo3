@@ -1,14 +1,10 @@
 > **원하는 영상이 안 나올 때, 막히지 않고 해결하는 체계적인 방법**
 
----
-
 ## 왜 트러블슈팅이 필요한가
 
 프롬프트를 아무리 잘 써도 처음부터 완벽한 결과가 나오는 경우는 드뭅니다. 중요한 것은 실패했을 때 **무작정 다시 쓰는 것이 아니라 원인을 찾고 정확히 수정하는 능력**입니다.
 
 이 챕터는 가장 자주 발생하는 9가지 문제 유형과 각각의 해결법을 다룹니다.
-
----
 
 ## 문제 진단 체크리스트
 
@@ -25,8 +21,6 @@
 8. 텍스트나 자막이 영상에 표시되는가?   → YES: 문제 유형 H
 9. 생성 자체가 실패하거나 거부당했는가? → YES: 문제 유형 I
 ```
-
----
 
 ## 문제 유형 A — 의도한 장면이 나오지 않음
 
@@ -51,8 +45,6 @@ film noir style."
 ```
 
 **원칙:** 장소, 인물, 시간, 분위기를 각각 명확하게 분리해서 서술하세요.
-
----
 
 ## 문제 유형 B — 카메라 구도가 의도와 다름
 
@@ -87,8 +79,6 @@ film noir style."
 | 위에서 아래로 | `high angle, bird's eye view` |
 | 카메라 이동 없음 | `static shot, locked camera` |
 | 천천히 다가감 | `slow dolly in, slow push-in` |
-
----
 
 ## 문제 유형 C — 조명과 색감이 맞지 않음
 
@@ -125,8 +115,6 @@ film noir style."
 | 액션 | `dramatic side lighting, high contrast, dynamic` |
 | 다큐멘터리 | `natural light, overcast sky, soft even lighting` |
 | SF | `neon accents, cool blue-green tones, artificial light sources` |
-
----
 
 ## 문제 유형 D — 오디오가 없거나 어색함
 
@@ -165,8 +153,6 @@ film noir style."
         tense whisper, urgency in voice]
 ```
 
----
-
 ## 문제 유형 E — 클립 간 캐릭터 외모가 달라짐
 
 **증상:** 같은 캐릭터를 여러 클립에서 생성했는데 매번 외모가 다름
@@ -188,8 +174,6 @@ white shirt visible at collar, small silver earrings.
 
 Google Flow에서 참조 이미지(Reference Image)를 업로드하면 외모 일관성이 크게 향상됩니다. (자세한 내용은 16장 참조)
 
----
-
 ## 문제 유형 F — 원치 않는 요소가 포함됨
 
 **증상:** 배경에 불필요한 사람, 텍스트, 어색한 오브젝트가 등장
@@ -202,8 +186,6 @@ Google Flow에서 참조 이미지(Reference Image)를 업로드하면 외모 �
 [Avoid: text on screen, extra people in background,
         cluttered objects, cartoonish elements]
 ```
-
----
 
 ## 문제 유형 G — 움직임이 어색하거나 과함
 
@@ -227,8 +209,6 @@ Google Flow에서 참조 이미지(Reference Image)를 업로드하면 외모 �
 "minimal movement, slight weight shift and breathing visible"
 ```
 
----
-
 ## 문제 유형 H — 영상에 텍스트/자막이 생성됨
 
 **증상:** 화면에 원치 않는 문자, 자막, 타이틀이 표시됨
@@ -249,8 +229,6 @@ Google Flow에서 참조 이미지(Reference Image)를 업로드하면 외모 �
 ```
 ... no text on screen, no subtitles, no captions, clean video only ...
 ```
-
----
 
 ## 문제 유형 I — 생성 거부 또는 오류
 
@@ -273,8 +251,6 @@ Google Flow에서 참조 이미지(Reference Image)를 업로드하면 외모 �
 너무 긴 프롬프트:
 핵심 요소만 남기고 200~300자 내외로 줄이기
 ```
-
----
 
 ## 반복 실패 시 대응 전략
 
@@ -311,8 +287,6 @@ film style, medium shot."
 + [Audio: market noise, rain]
 + slow tracking shot
 ```
-
----
 
 ## 빠른 참조 — 증상별 해결 키워드
 

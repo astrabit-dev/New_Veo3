@@ -10,8 +10,6 @@ ASMR 자르기 영상은 TikTok과 YouTube Shorts에서 꾸준히 높은 조회�
 - **무한 확장**: 크리스탈, 황금, 얼음, 음식, 보석 등 소재 무한
 - **알고리즘 친화적**: 높은 완주율과 재시청률
 
----
-
 ## 템플릿 구조
 
 ```
@@ -29,11 +27,10 @@ ASMR 자르기 영상은 TikTok과 YouTube Shorts에서 꾸준히 높은 조회�
 | 소리 | ASMR 핵심 요소 | "satisfying crystalline crunch sound" |
 | 단면 | 잘린 후 내부 묘사 | "revealing glowing pink interior with tiny seeds" |
 
----
-
 ## 완성 예시 1: 크리스탈 딸기 자르기
 
 ### 시나리오
+
 반투명 크리스탈로 만들어진 딸기를 날카로운 칼로 반으로 자르는 장면입니다. 자르면서 내부에서 빛이 나고 크리스탈 파편이 살짝 튀어오릅니다.
 
 ### 전체 프롬프트
@@ -50,11 +47,10 @@ Extreme close-up macro shot of a large translucent crystal strawberry sitting on
 - **"ASMR style, no music"**: 배경음악 없이 소리에만 집중하도록 명시
 - **"rainbow refractions"**: 크리스탈의 빛 굴절 시각 효과 지시
 
----
-
 ## 완성 예시 2: 황금 얼음 정육면체 자르기
 
 ### 시나리오
+
 순금으로 된 것처럼 빛나는 황금빛 얼음 정육면체를 정밀한 칼로 자르는 장면입니다. 잘릴 때 황금 파편과 수증기가 함께 피어오릅니다.
 
 ### 전체 프롬프트
@@ -71,8 +67,6 @@ Macro close-up of a perfect cube made of golden translucent ice sitting on a dar
 - **"cold mist from the cut surface"**: 얼음이 잘릴 때 나오는 수증기 물리 현상
 - **"god rays through the golden ice"**: 빛이 얼음을 통과하는 시각 효과
 
----
-
 ## 추가 ASMR 자르기 아이디어
 
 | 소재 | 특징 | 소리 묘사 |
@@ -83,8 +77,6 @@ Macro close-up of a perfect cube made of golden translucent ice sitting on a dar
 | 불꽃 얼음 | 내부에서 불꽃이 타오르는 얼음 | 얼음 균열+불꽃 소리 |
 | 무지개 치즈 | 층층이 무지개색 치즈 | 부드러운 치즈 자르는 소리 |
 | 달빛 석영 | 달빛을 담은 반투명 석영 | 고음의 크리스탈 소리 |
-
----
 
 ## 촬영 설정 팁
 

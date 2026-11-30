@@ -1,7 +1,5 @@
 > **프롬프트에 카메라를 넣는 순간, 영상이 달라집니다**
 
----
-
 ## 카메라 워크가 왜 중요한가
 
 같은 장면을 찍어도 카메라 각도와 움직임에 따라 완전히 다른 감정이 전달됩니다.
@@ -13,11 +11,10 @@
 
 Veo 3는 이런 영화 언어를 이해합니다. 프롬프트에 카메라 지시어를 넣으면 해당 방식으로 카메라가 배치되고 움직입니다.
 
----
-
 ## Veo 3가 이해하는 카메라 키워드
 
 ### 카메라 앵글
+
 ```
 eye level shot          - 아이레벨 (자연스럽고 중립적)
 low angle shot          - 로우앵글 (강인함, 위압감)
@@ -29,6 +26,7 @@ aerial shot             - 항공샷 (장대함, 전경)
 ```
 
 ### 샷 크기
+
 ```
 extreme wide shot       - 익스트림 와이드 (광활한 환경)
 wide shot               - 와이드샷 (전체 장면)
@@ -38,6 +36,7 @@ extreme close-up        - 익스트림 클로즈업 (눈, 손 등 세부)
 ```
 
 ### 카메라 움직임
+
 ```
 pan left / pan right    - 좌우 패닝 (가로로 이동)
 tilt up / tilt down     - 틸트 (상하 이동)
@@ -50,11 +49,10 @@ orbit / circular        - 피사체 주위를 원을 그리며
 zoom in / zoom out      - 줌 (화면 안으로/밖으로)
 ```
 
----
-
 ## 카메라 워크 실전 예시
 
 ### 예시 1: 영웅 등장 장면
+
 ```
 A battle-worn warrior emerges from the smoke,
 dramatic low angle shot looking up at the warrior,
@@ -64,6 +62,7 @@ epic cinematic style, triumphant mood.
 로우앵글 + 달리 포워드로 영웅을 극적으로 강인하게 표현
 
 ### 예시 2: 공포 장면
+
 ```
 A child sits alone in a dark hallway,
 high angle shot looking down,
@@ -73,6 +72,7 @@ dim overhead light, shadows creeping from both sides.
 하이앵글 + 핸드헬드로 취약함과 불안함 표현
 
 ### 예시 3: 자연 다큐
+
 ```
 Vast savanna stretching to the horizon at golden hour,
 slow aerial tracking shot from left to right,
@@ -82,6 +82,7 @@ cinematic wide shot, breathtaking scale.
 에어리얼 트래킹샷으로 장대한 자연 표현
 
 ### 예시 4: 친밀한 대화 장면
+
 ```
 Two old friends sharing coffee in a cozy café,
 over the shoulder shot switching between them,
@@ -91,6 +92,7 @@ intimate and nostalgic mood.
 OTS 샷으로 친밀감 표현
 
 ### 예시 5: 액션 추격 장면
+
 ```
 A spy races through narrow alleyways,
 fast-paced tracking shot following from behind,
@@ -99,8 +101,6 @@ rain-slicked streets reflecting neon lights,
 intense and breathless pace.
 ```
 트래킹샷 + 핸드헬드로 긴박감 표현
-
----
 
 ## 카메라 움직임과 감정의 관계
 
@@ -115,8 +115,6 @@ intense and breathless pace.
 | 버드아이 | 신의 시점, 전략적, 장대함 |
 | 스테디캠 | 우아함, 서정성 |
 | 원형 궤도 (오빗) | 인물 강조, 순간의 중요성 |
-
----
 
 ## 프롬프트에 카메라 정보 넣는 위치
 
@@ -134,8 +132,6 @@ An elderly violinist performs on a rain-soaked cobblestone square,
 dramatic side lighting from a street lamp,
 melancholic and beautiful atmosphere.
 ```
-
----
 
 ## 처음 배울 때 추천하는 카메라 키워드 5가지
 

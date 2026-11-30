@@ -1,7 +1,5 @@
 앵글이 "어디서 찍느냐"라면, 샷 타입은 "얼마나 가까이 찍느냐"입니다. 거리에 따라 전달되는 정보와 감정이 완전히 달라집니다.
 
----
-
 ## 샷 타입 1. 와이드 샷 (Wide Shot)
 
 **프롬프트 키워드:** `wide shot`, `wide-angle view`, `establishing shot`
@@ -20,8 +18,6 @@ vast frozen mountains stretching behind him.
 - 장소와 분위기를 한눈에 전달
 - 캐릭터가 환경 속에서 얼마나 작은지 보여줌
 - 이야기의 시작 장면으로 이상적
-
----
 
 ## 샷 타입 2. 미디엄 샷 (Medium Shot)
 
@@ -42,8 +38,6 @@ leaning forward on the interrogation table.
 - 대사와 몸짓을 함께 전달
 - 가장 자연스럽고 익숙한 샷
 
----
-
 ## 샷 타입 3. 클로즈업 (Close-Up)
 
 **프롬프트 키워드:** `close-up shot`, `close-up of the face`, `extreme close-up`
@@ -62,8 +56,6 @@ reflecting the burning city below.
 - 강렬한 감정적 연결
 - 미묘한 표정 변화까지 포착
 - 극적인 순간에 사용하면 효과 극대화
-
----
 
 ## 샷 타입 4. POV 샷 (Point of View)
 
@@ -85,8 +77,6 @@ hands visible gripping the torch.
 - 시청자를 장면 속으로 끌어들임
 - 공포, 탐험, 스포츠 장면에서 특히 효과적
 
----
-
 ## 샷 타입 5. 셀카 샷 (Selfie Shot)
 
 **프롬프트 키워드:** `selfie video`, `handheld selfie camera`, `arm's length shot`
@@ -106,8 +96,6 @@ dense forest visible in the background.
 - 개인적이고 친근한 느낌
 - TikTok, YouTube Shorts에 최적화
 - 유머러스한 캐릭터 콘텐츠에 완벽
-
----
 
 ## 샷 타입 선택 가이드
 

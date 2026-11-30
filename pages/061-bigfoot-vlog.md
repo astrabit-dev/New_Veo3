@@ -9,8 +9,6 @@
 
 VEO 3는 털이 많은 큰 생물체를 놀랍도록 현실감 있게 렌더링하며, 자연 환경과의 조화도 뛰어납니다.
 
----
-
 ## 템플릿 구조
 
 ```
@@ -28,11 +26,10 @@ VEO 3는 털이 많은 큰 생물체를 놀랍도록 현실감 있게 렌더링�
 | 환경 | 계절, 날씨, 배경 | "during blizzard, pine trees covered in snow" |
 | 소리 | 목소리, 자연 소리 | "deep raspy voice, wind howling" |
 
----
-
 ## 완성 예시 1: 빅풋 눈보라 브이로그
 
 ### 시나리오
+
 빅풋이 혼자 눈보라 속 숲을 걸으며 날씨에 대해 불평하는 브이로그를 촬영합니다.
 
 ### 전체 프롬프트
@@ -48,11 +45,10 @@ A massive Bigfoot with thick dark brown fur and large yellow eyes is holding a c
 - **"breath creates visible steam clouds"**: 추운 날씨의 현실감을 물리적으로 표현
 - **"camera shakes slightly"**: 브이로그 특유의 불안정한 핸드헬드 느낌 연출
 
----
-
 ## 완성 예시 2: 빅풋+예티 Area 51 돌격
 
 ### 시나리오
+
 빅풋과 예티가 함께 Area 51 게이트 앞에서 브이로그를 찍으며 버튼을 누르려 합니다. 2019년 Area 51 밈을 오마주하는 콘텐츠입니다.
 
 ### 전체 프롬프트
@@ -69,8 +65,6 @@ Two giant cryptids stand in front of a military gate at night in the Nevada dese
 - **"sixteen hours"**: 현실적인 숫자가 유머를 강화
 - **물리적 행동 묘사**: "slowly reaches... trembling with excitement"로 동작 지시
 
----
-
 ## 변형 아이디어
 
 | 버전 | 설정 | 포인트 |
@@ -79,8 +73,6 @@ Two giant cryptids stand in front of a military gate at night in the Nevada dese
 | 예티 온천 방문 | 일본 온천에 간 예티 | "드디어 따뜻하다"고 감동 |
 | 빅풋 도시 관광 | 뉴욕 타임스스퀘어 관광 | 사람들이 신경 안 씀 |
 | 빅풋 캠핑 | 사람들의 캠프 근처에서 본인이 캠핑 | 아이러니한 역전 상황 |
-
----
 
 ## 핵심 팁
 

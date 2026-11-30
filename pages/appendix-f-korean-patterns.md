@@ -1,14 +1,10 @@
 > **한국 문화·감성·미학에 특화된 프롬프트 — K-드라마, K-팝, 한국 일상**
 
----
-
 ## 왜 한국 특화 패턴이 필요한가
 
 Veo 3는 한국어 입력과 한국 문화 콘텐츠를 잘 이해합니다. 하지만 서양 영화 스타일로 학습된 기본 패턴과 달리, 한국 특유의 미학을 끌어내려면 **한국 맥락에 특화된 키워드와 구조**가 필요합니다.
 
 이 부록은 한국 콘텐츠 제작에서 검증된 패턴 모음입니다.
-
----
 
 ## 패턴 1: K-드라마 감성 장면
 
@@ -66,8 +62,6 @@ romantic K-drama first encounter aesthetic,
 warm orange and cold blue color contrast.
 [Audio: rain, distant street noise, soft romantic background score]
 ```
-
----
 
 ## 패턴 2: K-팝 퍼포먼스 & 뮤직비디오
 
@@ -127,8 +121,6 @@ coming-of-age K-pop MV aesthetic, youth and longing.
 [Audio: quiet school ambiance, distant footsteps fading away]
 ```
 
----
-
 ## 패턴 3: 한국 일상 감성 (생활 밀착형)
 
 ### 공식
@@ -185,8 +177,6 @@ candid documentary style, joyful and carefree Korean youth aesthetic.
 [Audio: laughter, guitar melody, distant river sounds, breeze, city hum]
 ```
 
----
-
 ## 패턴 4: 한옥과 전통 미학
 
 ### 공식
@@ -231,8 +221,6 @@ soft pre-dawn blue-grey light, no artificial light.
 [Avoid: modern elements, bright colors, any artificial lighting]
 ```
 
----
-
 ## 패턴 5: 한국 음식 B-롤
 
 ### 공식
@@ -264,8 +252,6 @@ soft pre-dawn blue-grey light, no artificial light.
  steam rising dramatically, Korean convenience store aesthetic"
 ```
 
----
-
 ## 한국 특화 오디오 키워드
 
 ```
@@ -281,8 +267,6 @@ soft pre-dawn blue-grey light, no artificial light.
 "Hongdae street performer crowd", "Namdaemun market vendor calls",
 "Seoul apartment elevator ding", "PC방 keyboard sounds"
 ```
-
----
 
 ## 요약 — 장르별 한국 특화 필수 키워드
 

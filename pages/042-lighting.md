@@ -2,21 +2,18 @@
 
 > **빛은 영상의 감정을 조각합니다**
 
----
-
 ## 조명이 영상에서 하는 일
 
 조명은 단순히 "밝게 하는 것"이 아닙니다. 조명은 감정을 만들고, 시선을 유도하고, 시간과 장소를 암시합니다.
 
 영화 감독들은 조명을 "감정의 붓"이라고 부릅니다. 프롬프트에 올바른 조명 키워드를 넣으면 AI가 그 감정에 맞는 빛을 배치합니다.
 
----
-
 ## 조명 유형 완전 가이드
 
 ### 자연광 계열
 
 #### 황금 아워 (Golden Hour)
+
 ```
 키워드: golden hour, golden light, warm amber sunlight,
         setting sun, sunrise glow, magic hour
@@ -33,6 +30,7 @@ lens flare from the setting sun
 ```
 
 #### 블루 아워 (Blue Hour)
+
 ```
 키워드: blue hour, twilight light, dusk sky,
         deep blue ambient light, evening glow
@@ -42,6 +40,7 @@ lens flare from the setting sun
 ```
 
 #### 한낮 (Harsh Midday)
+
 ```
 키워드: harsh midday sun, high noon lighting,
         strong overhead light, bleached sunlight
@@ -51,6 +50,7 @@ lens flare from the setting sun
 ```
 
 #### 흐린 날 (Overcast)
+
 ```
 키워드: overcast sky, diffused light, cloudy day lighting,
         soft even lighting
@@ -60,6 +60,7 @@ lens flare from the setting sun
 ```
 
 #### 달빛 (Moonlight)
+
 ```
 키워드: moonlight, silver moonlight, cold moonlight,
         lunar lighting, moonlit
@@ -68,11 +69,10 @@ lens flare from the setting sun
 감정: 신비, 낭만, 고독, 마법
 ```
 
----
-
 ### 인공광 계열
 
 #### 촛불 / 화톳불
+
 ```
 키워드: candlelight, firelight, flickering warm light,
         torch light, campfire glow
@@ -88,6 +88,7 @@ warm amber and orange tones, flickering light
 ```
 
 #### 형광등 (Fluorescent)
+
 ```
 키워드: fluorescent lighting, cool office lighting,
         institutional lighting, sterile white light
@@ -98,6 +99,7 @@ warm amber and orange tones, flickering light
 ```
 
 #### 네온 (Neon)
+
 ```
 키워드: neon lights, neon glow, neon pink and blue,
         cyberpunk lighting, LED glow
@@ -113,6 +115,7 @@ deep shadows between pools of colored light
 ```
 
 #### 스포트라이트 (Spotlight)
+
 ```
 키워드: single spotlight, dramatic spotlight,
         pool of light in darkness, key light
@@ -121,8 +124,6 @@ deep shadows between pools of colored light
 감정: 연극적, 드라마틱, 압박감
 주요 사용: 인터로게이션, 무대 공연, 드라마틱 강조
 ```
-
----
 
 ## 조명 방향과 효과
 
@@ -134,8 +135,6 @@ deep shadows between pools of colored light
 | 위 | overhead / top lighting | 고독, 차가움 |
 | 아래 | underlighting | 공포, 기이함 |
 | 빛 산란 | diffused light | 부드럽고 균일한 |
-
----
 
 ## 조명과 감정의 매핑
 
@@ -150,8 +149,6 @@ deep shadows between pools of colored light
 | 사이버펑크 | neon mixed lights, purple and pink glow |
 | 따뜻하고 아늑한 | firelight, golden hour, warm soft window light |
 
----
-
 ## 고급 조명 기법 키워드
 
 ```
@@ -163,11 +160,10 @@ high key lighting - 하이키 (밝고 그림자 적음, 긍정적)
 low key lighting - 로우키 (어둡고 그림자 많음, 드라마틱)
 ```
 
----
-
 ## 실전 조명 조합 예시
 
 ### 탐정 취조실
+
 ```
 harsh single overhead fluorescent light,
 deep shadows under the eyes and chin,
@@ -175,12 +171,14 @@ one character in the spotlight, one in shadow
 ```
 
 ### 로맨틱 저녁 식사
+
 ```
 warm candlelight, soft ambient glow,
 shallow depth of field with golden bokeh in background
 ```
 
 ### SF 우주선 내부
+
 ```
 cool blue ambient lighting, LED strip accents,
 harsh shadows, metallic surfaces catching the light

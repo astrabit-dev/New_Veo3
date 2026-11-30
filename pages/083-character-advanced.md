@@ -4,8 +4,6 @@ VEO 3는 매번 영상을 새롭게 생성합니다. "같은 캐릭터"를 다�
 
 이것은 **AI 영상 제작의 가장 큰 도전 중 하나**이며, 완벽하게 해결하기는 어렵습니다. 하지만 고급 전략을 사용하면 일관성을 크게 높일 수 있습니다.
 
----
-
 ## 전략 1: 상세 묘사 반복 (Character Card)
 
 캐릭터의 외형을 극도로 상세하게 묘사한 **"캐릭터 카드"**를 만들고, 모든 클립 프롬프트의 앞부분에 동일하게 붙여 넣습니다.
@@ -23,8 +21,6 @@ A young woman, mid-20s, approximately 165cm tall, athletic but slender build. He
 [CHARACTER: ELENA] A young woman, mid-20s... (위 전체 내용)
 ... [씬 내용] Elena walks through a crowded market, looking at a map in her hand.
 ```
-
----
 
 ## 전략 2: 핵심 구별 특징 설정
 
@@ -45,8 +41,6 @@ A young woman, mid-20s, approximately 165cm tall, athletic but slender build. He
 "a young man with a distinctive bright red mohawk haircut and a wolf tattoo on his right forearm, always wearing an oversized olive military jacket"
 ```
 
----
-
 ## 전략 3: 의상으로 캐릭터 고정
 
 사람의 얼굴보다 **의상**이 훨씬 일관되게 생성됩니다. 캐릭터를 설정할 때 의상을 매우 구체적으로 묘사하면, 얼굴이 약간 달라도 같은 캐릭터로 인식됩니다.
@@ -55,8 +49,6 @@ A young woman, mid-20s, approximately 165cm tall, athletic but slender build. He
 // 좋은 의상 묘사 예시
 "always wearing: a distinctive deep teal kimono-style jacket with gold dragon embroidery on the back, black fitted pants, white Converse high-tops, and a single pearl earring in the left ear"
 ```
-
----
 
 ## 전략 4: 참조 이미지 + Imagen 3 연계 (가장 강력)
 
@@ -138,8 +130,6 @@ cinematic noir style, wet pavement reflections.
 
 > **팁:** 같은 Imagen 3 프롬프트에 `"side profile view"`와 `"three-quarter view"`를 각각 사용하면 동일 인물의 다른 각도 이미지를 생성할 수 있습니다.
 
----
-
 ## 전략 5: 동일 프롬프트 재활용
 
 성공한 클립의 프롬프트를 저장해두고, 다음 클립에서 캐릭터 묘사 부분을 그대로 복사해서 사용합니다. 새로 쓰지 않으면 미묘한 표현 차이가 생깁니다:
@@ -156,8 +146,6 @@ cinematic noir style, wet pavement reflections.
 [Character base] + "Elena sits in a window seat on a train, watching the countryside pass by"
 ```
 
----
-
 ## 전략 6: 변화를 최소화하는 팁
 
 | 상황 | 문제 | 해결책 |
@@ -166,8 +154,6 @@ cinematic noir style, wet pavement reflections.
 | 다른 조명 환경 | 조명이 바뀌면 피부색이 다르게 보임 | 같은 조명 조건 유지 |
 | 격렬한 움직임 | 움직임 블러로 얼굴 디테일 손실 | 느린 움직임 선호 |
 | 극단적 각도 | 정면/측면/후면이 다른 사람처럼 보일 수 있음 | 비슷한 앵글 유지 |
-
----
 
 ## 현실적인 기대치
 

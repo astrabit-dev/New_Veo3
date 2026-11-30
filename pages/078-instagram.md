@@ -11,8 +11,6 @@ Instagram Reels는 TikTok과 형식이 비슷하지만 알고리즘이 다르게
 
 TikTok이 완전한 발견의 플랫폼이라면, Instagram은 **관계와 심미성의 플랫폼**입니다. 팔로워들과의 관계가 중요하고, 아름다운 비주얼이 저장율을 높입니다.
 
----
-
 ## 정사각형 vs 세로형 선택
 
 Instagram에서는 세 가지 비율이 사용됩니다:
@@ -24,8 +22,6 @@ Instagram에서는 세 가지 비율이 사용됩니다:
 | 4:5 세로형 | 피드 포스트 (세로) | 피드에서 가장 큰 공간 차지 |
 
 **Reels는 9:16이 기본**입니다. 하지만 영상을 피드에도 공유한다면 4:5로 먼저 만들고 Reels에는 여백을 추가하는 것도 방법입니다.
-
----
 
 ## 감성적 편집 팁
 
@@ -56,8 +52,6 @@ Instagram 사용자는 TikTok보다 더 오래 한 영상을 보려는 경향이
 - 감동적인 드라마 장면 (감정 반응)
 - 실용적인 정보가 담긴 영상 (참고하려고 저장)
 
----
-
 ## Instagram Reels에 맞는 프롬프트 스타일
 
 ### 예시 1: 감성 자연 영상 (저장율 높은 유형)
@@ -72,8 +66,6 @@ Vertical 9:16 format. A lone figure stands at the edge of a cliff overlooking an
 Vertical 9:16 format. A glass of iced matcha latte sits on a wooden café table by a large window on a rainy day. The rain streaks down the window behind the drink, slightly blurring the cozy café interior. Steam rises very gently from the warm part of the drink. A hand in a cozy oversized cream sweater enters the frame and wraps around the glass. The window light catches the condensation droplets on the glass. Everything is soft, warm, and incredibly cozy. Color grade: warm creams, muted greens, soft browns. No text. No voiceover. Just the ambient café sounds: rain against window, soft music from a distance, the gentle clink of the glass on the table. Aesthetic, cozy, minimal, perfect for Instagram Reels. 10 seconds.
 ```
 
----
-
 ## 캡션과 자막 전략
 
 Instagram에서 캡션은 매우 중요합니다:
@@ -85,8 +77,6 @@ Instagram에서 캡션은 매우 중요합니다:
 4. 해시태그: 5-10개 (TikTok보다 적게)
 
 **자막**: Instagram 사용자의 약 70%가 소리 없이 시청합니다. VEO 3 영상에 대사가 있다면 반드시 자막을 추가하세요.
-
----
 
 ## Instagram용 VEO 3 체크리스트
 

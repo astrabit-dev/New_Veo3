@@ -2,8 +2,6 @@
 
 장면 전환은 단순히 클립A에서 클립B로 넘어가는 것이 아닙니다. 좋은 전환은 **시간, 공간, 감정의 변화**를 시청자에게 자연스럽게 전달합니다. 영화감독들이 수십 년 동안 연구해온 편집 기법들을 VEO 3 프롬프트 계획에 적용해봅시다.
 
----
-
 ## 부드러운 전환을 위한 프롬프트 기법
 
 ### 기법 1: 매칭 컷 (Match Cut)
@@ -24,8 +22,6 @@
 ```
 둥근 시계와 둥근 달이 시각적으로 연결됩니다.
 
----
-
 ### 기법 2: 방향성 연결
 
 캐릭터나 움직임의 방향을 이용해 연결감을 만드는 방법입니다.
@@ -42,8 +38,6 @@
 클립 A: "The warrior runs from left to right across a stone bridge..."
 클립 B: "Continuing from the right, the warrior enters a castle gate, still moving right..."
 ```
-
----
 
 ## 시작 프레임과 끝 프레임 매칭
 
@@ -67,11 +61,10 @@
 "Starting from just inside the doorway, looking back at the open door and then turning to face the interior..."
 ```
 
----
-
 ## 컷 전환 vs 페이드
 
 ### 컷(Cut)
+
 한 클립에서 다른 클립으로 즉각 전환. 가장 흔한 전환 방식.
 
 **효과적인 사용:**
@@ -82,6 +75,7 @@
 프롬프트 계획: 시작/끝 프레임의 구도와 조명을 맞춥니다.
 
 ### 페이드(Fade)
+
 화면이 검어지거나 흰 화면으로 사라졌다가 다시 등장.
 
 **효과적인 사용:**
@@ -96,9 +90,8 @@
 ```
 
 ### 크로스 디졸브(Cross Dissolve)
-한 클립이 서서히 사라지며 다른 클립이 겹쳐 나타남. 편집 툴에서 처리.
 
----
+한 클립이 서서히 사라지며 다른 클립이 겹쳐 나타남. 편집 툴에서 처리.
 
 ## 색상과 조명으로 연결감 만들기
 
@@ -128,8 +121,6 @@
 희망/행복한 장면: "warm golden, high saturation, soft glow"
 위험/긴장 장면: "deep red tones, harsh shadows, low key lighting"
 ```
-
----
 
 ## 장면 전환 체크리스트
 

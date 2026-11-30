@@ -8,24 +8,22 @@
 - 생성 시간: 30초-1분
 - 크레딧 소요: 약 10-20크레딧
 - 품질: 괜찮지만 디테일이 부족함
-- 오디오: ❌ 묵음
+- 오디오: X 묵음
 - 용도: 아이디어 검증, 방향성 확인
 
 **Veo 3.1 Lite (중간 모드) ← 신규**
 - 생성 시간: 1-2분
 - 크레딧 소요: 약 30-50크레딧
 - 품질: 매우 좋음, SNS 게시 수준
-- 오디오: ✅ 기본 (환경음, 배경음악)
+- 오디오: O 기본 (환경음, 배경음악)
 - 용도: SNS 콘텐츠, 중간 검증, 오디오 필요한 준완성 영상
 
 **Veo 3.1 High Quality (고품질 모드)**
 - 생성 시간: 2-5분
 - 크레딧 소요: 약 80-100크레딧
 - 품질: 최고 수준, 영화적 디테일
-- 오디오: ✅ 완전 (대화, 환경음, 음악)
+- 오디오: O 완전 (대화, 환경음, 음악)
 - 용도: 최종 납품, 포트폴리오, 게시
-
----
 
 ## 상세 비교표
 
@@ -41,8 +39,6 @@
 | 움직임 유동성 | 보통 | 자연스러움 | 매끄러움 |
 | 카메라 움직임 | 단순 | 향상됨 | 영화적 |
 | 음향 품질 | 없음 | 기본 (환경음·음악) | 풍부함 (대화 포함) |
-
----
 
 ## 언제 어떤 모드를 쓸지: 결정 트리
 
@@ -70,8 +66,6 @@ Fast Mode 결과 확인
    NO  → Veo 3.1 Lite 유지 또는 Fast Mode 유지
 ```
 
----
-
 ## 비용 대비 효과 분석
 
 ### 시나리오: 새 콘텐츠 아이디어 테스트
@@ -94,8 +88,6 @@ Fast Mode 결과 확인
 - Veo 3.1 High Quality 최종: 90크레딧
 - **총 160크레딧 소비** — Lite 단계에서 SNS 게시도 가능하므로 실질적 비용 효율 높음
 
----
-
 ## Fast Mode를 쓰면 안 되는 경우
 
 Fast Mode도 훌륭하지만, 절대로 써서는 안 되는 상황이 있습니다:
@@ -104,8 +96,6 @@ Fast Mode도 훌륭하지만, 절대로 써서는 안 되는 상황이 있습니
 2. **포트폴리오용 쇼케이스**: 당신의 실력을 보여주는 영상
 3. **대형 플랫폼 업로드**: YouTube, Instagram에서 고품질이 노출에 유리
 4. **감정 표현이 핵심인 장면**: 배우의 미세한 표정이 중요한 경우
-
----
 
 ## 모드별 프롬프트 차이
 
@@ -120,8 +110,6 @@ Fast Mode에서는 긴 프롬프트의 모든 디테일이 반영되지 않을 �
 ```
 "An elderly male wizard with long silver beard and deep navy robes stands at the center of a vast underground cavern. His outstretched hands crackle with blue-white lightning that arcs upward to the stalactites above. The lightning illuminates his weathered face with intense shadows. The camera slowly orbits around him at medium distance. Audio: thunderous crackling, distant echo, dramatic orchestral score building. Cinematic, 8K, dramatic chiaroscuro lighting."
 ```
-
----
 
 ## 실용 규칙 요약
 

@@ -34,8 +34,6 @@ JSON 형식으로 출력해주세요. 각 필드에 구체적이고 시각적인
 이 JSON은 VEO 3에 직접 붙여넣을 수 있도록 완성된 형태로 작성해주세요.
 ```
 
----
-
 ## 단계별 커스터마이징 방법
 
 ### Step 1: 제품 시각화
@@ -82,11 +80,10 @@ studio white + minimal lighting = 미니멀하고 세련됨
 - 2막 (2-6초): 전체 공개 / 제품 특징 탐색
 - 3막 (6-8초): 클라이맥스 / CTA / 브랜드 각인
 
----
-
 ## 흔한 실수와 수정법
 
 ### 실수 1: 너무 짧고 추상적인 description
+
 ```json
 // 나쁜 예
 "description": "black energy drink can"
@@ -96,6 +93,7 @@ studio white + minimal lighting = 미니멀하고 세련됨
 ```
 
 ### 실수 2: 모순된 스타일 요소
+
 ```json
 // 나쁜 예 (미니멀 + 과도한 요소 충돌)
 "style": "minimal, clean, zen",
@@ -107,6 +105,7 @@ studio white + minimal lighting = 미니멀하고 세련됨
 ```
 
 ### 실수 3: 모든 것을 움직이려는 욕심
+
 ```json
 // 나쁜 예 (혼란스러운 움직임)
 "motion": "can rotates fast while spinning and jumping and bouncing and sparks fly everywhere and camera also spins around"
@@ -116,9 +115,8 @@ studio white + minimal lighting = 미니멀하고 세련됨
 ```
 
 ### 실수 4: 인물 포함 시 부자연스러움
-제품 광고에서 인물을 포함하고 싶다면 `keywords`에 "no close-ups of faces, focus on hands only"를 추가하거나, 완전히 실루엣으로만 인물을 처리하는 것이 안전합니다.
 
----
+제품 광고에서 인물을 포함하고 싶다면 `keywords`에 "no close-ups of faces, focus on hands only"를 추가하거나, 완전히 실루엣으로만 인물을 처리하는 것이 안전합니다.
 
 ## 나만의 템플릿 저장 시스템
 

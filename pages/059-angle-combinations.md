@@ -2,8 +2,6 @@
 
 실제 영화에서는 단 하나의 앵글만 사용하지 않습니다. 여러 앵글을 조합하여 감정의 흐름을 만들어냅니다. VEO 3에서도 장면별로 다른 앵글 조합을 사용해보세요.
 
----
-
 ## 장면 유형별 추천 앵글 조합
 
 ### 오프닝 / 도입 장면
@@ -27,8 +25,6 @@ on a misty hilltop at dawn.
 클로즈업: Close-up of the figure's determined eyes beneath the hood.
 ```
 
----
-
 ### 클라이막스 / 대결 장면
 
 목표: 긴장감 극대화, 감정의 정점
@@ -49,8 +45,6 @@ Over-the-shoulder shot — hero facing villain across the rooftop.
 Camera slowly dollies in as the final blow is struck.
 ```
 
----
-
 ### 감성 / 드라마 장면
 
 목표: 감정적 연결, 슬픔이나 그리움
@@ -61,8 +55,6 @@ Camera slowly dollies in as the final blow is struck.
 2. 클로즈업 (눈물, 표정)
 3. OTS 또는 하이 앵글 (외로움 강조)
 ```
-
----
 
 ### 액션 / 추격 장면
 
@@ -76,8 +68,6 @@ Camera slowly dollies in as the final blow is struck.
 4. 와이드 샷 (전체 규모)
 ```
 
----
-
 ### 브이로그 / 소셜 콘텐츠
 
 목표: 친근함, 시청자와의 연결
@@ -89,8 +79,6 @@ Camera slowly dollies in as the final blow is struck.
 3. 핸드헬드 와이드 (활동 장면)
 4. 셀카 샷 (마무리, 반응)
 ```
-
----
 
 ## 단일 클립에서 움직임으로 앵글 전환
 
@@ -109,8 +97,6 @@ Starting close on the woman's face as she looks up,
 the camera slowly dollies back to reveal
 she is standing alone in the middle of an empty stadium.
 ```
-
----
 
 ## 핵심 원칙
 

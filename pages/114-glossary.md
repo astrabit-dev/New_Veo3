@@ -1,7 +1,5 @@
 VEO 3 프롬프트에서 사용하는 영상/카메라 용어들을 알파벳 순서로 정리했습니다.
 
----
-
 ## A
 
 **Aerial Shot (항공샷)**
@@ -16,8 +14,6 @@ VEO 3 프롬프트에서 사용하는 영상/카메라 용어들을 알파벳 �
 렌즈의 빛 입력량을 조절하는 개구부. 조리개를 넓게 열면 배경이 흐려짐(얕은 심도).
 프롬프트 예시: `wide aperture, shallow depth of field, background blur`
 
----
-
 ## B
 
 **B-roll (비-롤)**
@@ -31,8 +27,6 @@ VEO 3 프롬프트에서 사용하는 영상/카메라 용어들을 알파벳 �
 **Bird's Eye View (버드아이뷰)**
 새가 하늘에서 아래를 내려다보는 것과 같은 정면 하향 촬영.
 프롬프트 예시: `bird's eye view looking straight down`
-
----
 
 ## C
 
@@ -53,8 +47,6 @@ VEO 3 프롬프트에서 사용하는 영상/카메라 용어들을 알파벳 �
 **Cutaway (컷어웨이)**
 메인 장면에서 잠깐 다른 장면을 보여주는 것. 정보 제공이나 긴장감 조성에 사용.
 
----
-
 ## D
 
 **Depth of Field (심도 / DOF)**
@@ -72,8 +64,6 @@ VEO 3 프롬프트에서 사용하는 영상/카메라 용어들을 알파벳 �
 카메라를 비스듬히 기울인 앵글. 불안감, 긴장감, 혼란을 표현.
 프롬프트 예시: `dutch angle, tilted camera, psychological tension`
 
----
-
 ## E
 
 **Establishing Shot (설정샷)**
@@ -82,8 +72,6 @@ VEO 3 프롬프트에서 사용하는 영상/카메라 용어들을 알파벳 �
 
 **Exposure (노출)**
 센서에 들어오는 빛의 양. 과노출(overexposed)은 너무 밝음, 저노출(underexposed)은 너무 어두움.
-
----
 
 ## F
 
@@ -99,8 +87,6 @@ VEO 3 프롬프트에서 사용하는 영상/카메라 용어들을 알파벳 �
 초당 촬영되는 프레임 수. 24fps(영화적), 30fps(TV), 60fps(스포츠), 120fps(슬로우모션).
 프롬프트 예시: `ultra slow motion, 240fps`
 
----
-
 ## H
 
 **Handheld (핸드헬드)**
@@ -111,22 +97,16 @@ VEO 3 프롬프트에서 사용하는 영상/카메라 용어들을 알파벳 �
 밝은 영역과 어두운 영역의 디테일을 모두 살린 높은 다이나믹 레인지 영상.
 프롬프트 예시: `HDR lighting, detail in both shadows and highlights`
 
----
-
 ## I
 
 **Insert Shot (인서트샷)**
 메인 장면 중간에 삽입되는 특정 사물이나 디테일의 클로즈업.
 프롬프트 예시: `insert shot of the hand reaching for the key`
 
----
-
 ## J
 
 **Jump Cut (점프컷)**
 같은 피사체를 찍은 두 클립 사이에 약간의 시간이 건너뛰어 갑자기 위치가 변하는 편집. 시간 경과나 혼란을 표현.
-
----
 
 ## L
 
@@ -137,8 +117,6 @@ VEO 3 프롬프트에서 사용하는 영상/카메라 용어들을 알파벳 �
 **Low Angle (로우앵글)**
 카메라를 낮은 위치에서 피사체를 올려보는 앵글. 피사체가 크고 강하게 보임.
 프롬프트 예시: `dramatic low angle shot looking up`
-
----
 
 ## M
 
@@ -152,8 +130,6 @@ VEO 3 프롬프트에서 사용하는 영상/카메라 용어들을 알파벳 �
 **Montage (몽타주)**
 여러 짧은 클립을 빠르게 이어붙여 시간 경과나 감정의 변화를 표현.
 
----
-
 ## O
 
 **Orbital Shot (오비탈샷)**
@@ -163,8 +139,6 @@ VEO 3 프롬프트에서 사용하는 영상/카메라 용어들을 알파벳 �
 **OTS (Over The Shoulder Shot, 어깨 너머 샷)**
 한 인물의 어깨 너머로 다른 인물이나 사물을 보여주는 샷. 대화 장면에서 자주 사용.
 프롬프트 예시: `over-the-shoulder shot of their conversation`
-
----
 
 ## P
 
@@ -180,8 +154,6 @@ VEO 3 프롬프트에서 사용하는 영상/카메라 용어들을 알파벳 �
 초점을 전경에서 배경으로, 또는 배경에서 전경으로 이동하는 기법.
 프롬프트 예시: `rack focus from foreground flower to background figure`
 
----
-
 ## R
 
 **Rack Focus (랙포커스)**
@@ -189,8 +161,6 @@ VEO 3 프롬프트에서 사용하는 영상/카메라 용어들을 알파벳 �
 
 **Reaction Shot (리액션샷)**
 어떤 사건이나 발언에 대한 인물의 반응을 포착하는 샷.
-
----
 
 ## S
 
@@ -205,8 +175,6 @@ VEO 3 프롬프트에서 사용하는 영상/카메라 용어들을 알파벳 �
 카메라를 안정적으로 들고 이동 촬영할 수 있는 장비. 부드러운 이동 촬영.
 프롬프트 예시: `steadicam smooth tracking through the corridor`
 
----
-
 ## T
 
 **Tilt (틸트)**
@@ -220,8 +188,6 @@ VEO 3 프롬프트에서 사용하는 영상/카메라 용어들을 알파벳 �
 **Two-Shot (투샷)**
 두 인물이 함께 화면에 보이는 샷. 대화나 관계를 보여줄 때.
 프롬프트 예시: `two-shot of both characters facing each other`
-
----
 
 ## W
 

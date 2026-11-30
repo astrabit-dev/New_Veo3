@@ -1,7 +1,5 @@
 > **숏폼은 예쁜 영상이 아니라 "멈추게 하는 1초"의 싸움입니다. 1초를 못 잡으면 나머지 14초는 없습니다.**
 
----
-
 ## 숏폼 3법칙
 
 1. **0초에 사건이 있어야 합니다.** 풍경으로 시작하면 스크롤됩니다. 손, 얼굴, 움직임, 소리 중 하나가 첫 프레임에 있어야 합니다.
@@ -27,8 +25,6 @@ GitHub의 UGC 프롬프트 저장소가 정리한 구조는 6단계입니다.
 - 해도 되는 것: 핸드헬드 느낌, 창작자 말투, 집 안 배경, 직접 시연, 실제 기능 설명
 
 프롬프트에는 `creator-style ad`라고 쓰고, `real customer testimonial`이라고 쓰지 마세요. 이 구분이 나중에 플랫폼 심사와 법적 문제를 가릅니다.
-
----
 
 ## A. 훅 — 첫 1~2초 (1~8)
 
@@ -112,8 +108,6 @@ SFX: paws, crash, and a small yelp. No dialogue, no text.
 
 **포인트:** 웃음은 파괴에서 나옵니다. 파괴의 **위치와 결과**를 구체적으로.
 
----
-
 ## B. 공감 문제 (9~14)
 
 ## 9. 아침의 혼란
@@ -175,8 +169,6 @@ SFX: room tone, a clock ticking. No dialogue.
 ```
 
 **포인트:** 갈등은 대사 없이도 됩니다. 침묵과 시선으로.
-
----
 
 ## C. 단순 데모와 증거 (15~20)
 
@@ -240,8 +232,6 @@ The display shows a short number. No dialogue, no other text.
 
 **포인트:** 짧은 숫자는 렌더링 성공률이 높습니다. 단위까지 넣지 마세요.
 
----
-
 ## D. CTA와 엔딩 (21~24)
 
 ## 21. 자연스러운 CTA
@@ -282,8 +272,6 @@ SFX: the same thud from the opening. No dialogue, no text.
 ```
 
 **포인트:** 첫 프레임과 같은 구도로 끝내면 자동 반복 재생에서 이탈이 줄어듭니다.
-
----
 
 ## E. 유튜브·롱폼 (25~30)
 
@@ -347,8 +335,6 @@ SFX: distant traffic, soft wind. No dialogue, no text.
 
 **포인트:** 다음 영상으로 넘길 여백. 유튜브 엔드카드가 올라갈 자리를 비워 두세요.
 
----
-
 ## 30초 릴스의 6샷 캐던스
 
 한 번에 30초를 뽑지 않습니다. Omni는 15초까지이므로 **두 번 뽑아 붙이는 것**이 기본입니다.
@@ -371,8 +357,6 @@ Visual theme for every shot: warm cream and espresso palette, soft window light,
 
 이 문장을 **6개 샷 프롬프트 모두에 복사**하세요. 귀찮지만 이게 전부입니다.
 
----
-
 ## 플랫폼별로 달라지는 것
 
 | 항목 | TikTok | Instagram Reels | YouTube Shorts | YouTube 롱폼 |
@@ -385,8 +369,6 @@ Visual theme for every shot: warm cream and espresso palette, soft window light,
 
 공통점 하나: **세로 영상은 자막·UI가 아래쪽을 가립니다.** 얼굴과 손을 하단 20%에 두지 마세요.
 
----
-
 ## 9:16 수직 문법 5원칙
 
 1. **가로를 잘라 쓰지 않습니다.** 좌우가 잘린 구도가 아니라, 위아래로 층을 만듭니다(아래: 바닥·손 / 중간: 인물 / 위: 창문·계단·목적지).
@@ -394,8 +376,6 @@ Visual theme for every shot: warm cream and espresso palette, soft window light,
 3. **전신 동작 전에 넓혀 둡니다.** 서기·돌기·뛰기 전에는 pull back이나 tilt로 머리·발 공간을 확보합니다.
 4. **빈 공간에 기능을 줍니다.** 위쪽 여백은 "거리·기다림·목적지"여야 하고, 그냥 비어 있으면 안 됩니다.
 5. **가로 이동은 짧게.** pan·truck은 이동 거리를 줄이고 도착 지점을 화면 안에 남깁니다.
-
----
 
 ### 참고한 공식 문서 및 GitHub 오픈소스 출처
 

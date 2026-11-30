@@ -11,8 +11,6 @@
 - **독특한 시각**: SF 세계관에서 보통 사람의 시점을 보여주는 새로운 관점
 - **팬덤 공유**: 스타워즈 팬들이 적극적으로 공유하는 콘텐츠
 
----
-
 ## 템플릿 구조
 
 ```
@@ -29,11 +27,10 @@
 | 불만 | 현실적이고 공감되는 내용 | "complaining about the terrible food options" |
 | 아이러니 | SF 설정 + 현실 문제의 충돌 | "Darth Vader walked by and didn't say hi" |
 
----
-
 ## 완성 예시 1: 사막에서 불평하는 스톰트루퍼
 
 ### 시나리오
+
 타투인 행성의 사막에 배치된 스톰트루퍼가 더위와 열악한 근무 환경에 대해 브이로그로 불평합니다.
 
 ### 전체 프롬프트
@@ -50,11 +47,10 @@ A stormtrooper in white Imperial armor, slightly dusty and sand-scuffed, stands 
 - **"Tusken Raider briefly pokes its head up"**: 배경의 SF 디테일로 세계관 강화
 - **"different work environment"**: 평범한 직장인 언어를 사용해 공감대 형성
 
----
-
 ## 완성 예시 2: 데스스타 구내식당에서 불만 토로하는 스톰트루퍼
 
 ### 시나리오
+
 데스스타 구내식당에서 점심을 먹으려는 스톰트루퍼가 메뉴와 직장 문화에 대해 불평합니다.
 
 ### 전체 프롬프트
@@ -71,8 +67,6 @@ Inside the Death Star's crowded cafeteria — long metal tables, harsh fluoresce
 - **"Imperial march plays faintly"**: 세계관 음악을 배경음으로 활용한 아이러니
 - **"other stormtroopers eat in silence, some visibly miserable"**: 집단적 불행의 코미디
 
----
-
 ## 변형 아이디어
 
 | 상황 | 불만 내용 | SF 아이러니 |
@@ -82,8 +76,6 @@ Inside the Death Star's crowded cafeteria — long metal tables, harsh fluoresce
 | 다스베이더 비서 | 회의록 작성 | 포스 질식 공격 받을까 봐 무서움 |
 | 훈련소 신병 | 사격 연습인데 다 빗나감 | 공식 설정: 스톰트루퍼는 못 쏨 |
 | IT 지원팀 | 죽음의 별 네트워크 관리 | 루크가 또 해킹함 |
-
----
 
 ## 대사 작성 팁
 

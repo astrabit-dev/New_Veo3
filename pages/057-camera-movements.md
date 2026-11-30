@@ -1,7 +1,5 @@
 정적인 샷도 훌륭하지만, 카메라가 움직이면 영상이 살아 숨 쉬기 시작합니다. VEO 3는 프롬프트에 카메라 움직임을 지정하면 실제 카메라가 움직이는 것처럼 영상을 생성합니다.
 
----
-
 ## 움직임 1. 팬 (Pan)
 
 **방향:** 좌우로 수평 이동
@@ -21,8 +19,6 @@ revealing the full scale of the fallen civilization.
 - 두 대상 사이의 관계 표현
 - 장면 전환 효과
 
----
-
 ## 움직임 2. 틸트 (Tilt)
 
 **방향:** 상하로 수직 이동
@@ -41,8 +37,6 @@ to his battle-worn face, revealing his determined expression.
 - 높은 건물, 산, 동상의 규모 표현
 - 캐릭터를 위엄 있게 소개할 때
 - 놀라운 무언가를 드라마틱하게 공개할 때
-
----
 
 ## 움직임 3. 트래킹 / 달리 (Tracking / Dolly)
 
@@ -67,8 +61,6 @@ The camera slowly dollies in toward the woman's face
 as she reads the letter, her expression falling.
 ```
 
----
-
 ## 움직임 4. 핸드헬드 (Handheld)
 
 **효과:** 카메라가 살짝 흔들려 다큐멘터리, 브이로그, 전쟁 영화 느낌.
@@ -87,8 +79,6 @@ the crowded protest, camera slightly shaking.
 - 브이로그, 다큐멘터리 스타일
 - 소셜 미디어 셀카 영상
 
----
-
 ## 움직임 5. 오비탈 / 궤도 샷 (Orbital)
 
 **효과:** 카메라가 피사체 주위를 360도로 도는 영화적 효과.
@@ -106,8 +96,6 @@ revealing its sleek design from all angles.
 - 영웅적 캐릭터 소개
 - 중요한 물체나 장소 강조
 
----
-
 ## 카메라 움직임 조합
 
 여러 움직임을 조합하면 더욱 영화적인 효과를 낼 수 있습니다.
@@ -123,8 +111,6 @@ then slowly dollies in as it reveals the warrior's face.
 The camera pans right to reveal the battlefield,
 then tracks behind the hero as she charges forward.
 ```
-
----
 
 ## 요약표
 

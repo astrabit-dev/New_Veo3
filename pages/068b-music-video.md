@@ -1,7 +1,5 @@
 > **Veo 3로 음악에 맞는 영상 클립을 만드는 실전 전략**
 
----
-
 ## 뮤직비디오의 특성
 
 뮤직비디오는 다른 콘텐츠와 다른 접근이 필요합니다.
@@ -12,8 +10,6 @@
 - **아티스트 비주얼**: 가수나 퍼포머의 외형 일관성이 핵심
 
 Veo 3는 8초 클립을 생성하므로, 뮤직비디오는 여러 클립을 CapCut에서 편집하는 방식으로 완성합니다.
-
----
 
 ## 뮤직비디오 제작 기본 전략
 
@@ -48,8 +44,6 @@ BPM 기준 컷 편집 가이드:
 - 비주얼·카메라·조명·분위기에 집중
 ```
 
----
-
 ## 장르별 템플릿
 
 ### 템플릿 1 — K-팝 스타일 퍼포먼스
@@ -81,8 +75,6 @@ high energy K-pop MV style.
 [Avoid: blurry motion, out-of-sync movement, casual clothing]
 ```
 
----
-
 ### 템플릿 2 — 감성 발라드 (솔로 아티스트)
 
 **장르:** 감성적, 고독, 자연 배경
@@ -108,8 +100,6 @@ soft rain on glass in background,
 intimate and introspective, film grain texture.
 [Audio: gentle rain, no dialogue]
 ```
-
----
 
 ### 템플릿 3 — 힙합 / 트랩 (거리·도시)
 
@@ -137,8 +127,6 @@ powerful and triumphant visual energy.
 [Avoid: daytime lighting, suburban backgrounds, cheerful color palette]
 ```
 
----
-
 ### 템플릿 4 — 인디 / 얼터너티브 (몽환·필름)
 
 **장르:** 몽환적, 필름 질감, 아날로그 감성
@@ -162,8 +150,6 @@ film-burned edges vignette,
 8mm film aesthetic, super slow motion 240fps feel.
 [Avoid: clean modern look, sharp digital quality, fast cuts]
 ```
-
----
 
 ### 템플릿 5 — 일렉트로닉 / EDM (추상·시각 효과)
 
@@ -190,8 +176,6 @@ moving slowly then suddenly expanding outward,
 visual music art style, ethereal.
 [Avoid: realistic environments, people, text]
 ```
-
----
 
 ## 뮤직비디오 편집 가이드 (CapCut)
 
@@ -226,8 +210,6 @@ K-팝 퍼포먼스: 채도 +15, 대비 +20, 쿨한 색온도
 인디: 채도 -20~-30, 필름 그레인 필터, 페이드 블랙 포인트
 EDM: 채도 최대, Vivid 필터, 네온 강조
 ```
-
----
 
 ## 프로 팁
 

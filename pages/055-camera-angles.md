@@ -1,7 +1,5 @@
 카메라 앵글은 시청자가 피사체를 어떤 시점으로 바라보는지를 결정합니다. 아래 7가지 앵글을 숙지하면 원하는 감정을 정확하게 연출할 수 있습니다.
 
----
-
 ## 앵글 1. 아이 레벨 (Eye Level)
 
 **프롬프트 키워드:** `camera at eye level`, `eye-level shot`
@@ -13,8 +11,6 @@
 ```
 예시: Camera at eye level with the man standing on the hilltop.
 ```
-
----
 
 ## 앵글 2. 하이 앵글 (High Angle)
 
@@ -28,8 +24,6 @@
 예시: High angle shot looking down at the soldier in the ruins.
 ```
 
----
-
 ## 앵글 3. 로우 앵글 (Low Angle)
 
 **프롬프트 키워드:** `low angle shot`, `shot from below`, `looking up at`
@@ -42,8 +36,6 @@
 예시: Low angle shot from the ground, looking up at the warrior.
 ```
 
----
-
 ## 앵글 4. 버드 아이 뷰 (Bird's Eye View)
 
 **프롬프트 키워드:** `bird's-eye shot`, `top-down shot`, `directly above`
@@ -55,8 +47,6 @@
 ```
 예시: Bird's-eye shot directly above the ancient city at sunrise.
 ```
-
----
 
 ## 앵글 5. 오버 더 숄더 (Over The Shoulder, OTS)
 
@@ -71,8 +61,6 @@
 looking at the suspect across the table.
 ```
 
----
-
 ## 앵글 6. 더치 앵글 (Dutch Angle)
 
 **프롬프트 키워드:** `dutch angle`, `tilted camera`, `canted angle`
@@ -84,8 +72,6 @@ looking at the suspect across the table.
 ```
 예시: Dutch angle shot of the villain in the dark corridor.
 ```
-
----
 
 ## 앵글 7. 1인칭 시점 (First Person / POV)
 
@@ -99,8 +85,6 @@ looking at the suspect across the table.
 예시: First-person POV shot walking through the haunted forest,
 hands visible holding a flashlight.
 ```
-
----
 
 ## 한눈에 보기 요약표
 

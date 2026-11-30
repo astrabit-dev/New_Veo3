@@ -1,14 +1,10 @@
 > **Veo 3에서 그린 스크린을 활용하는 창의적 방법**
 
----
-
 ## Veo 3와 그린 스크린
 
 전통적인 영화 제작에서 그린 스크린(크로마키)은 배우를 촬영하고 배경을 나중에 교체하는 기법입니다. Veo 3에서도 이 개념을 활용할 수 있습니다.
 
 **중요한 차이:** Veo 3는 실제 그린 스크린 촬영 장비가 없어도 됩니다. AI에게 "그린 스크린 배경 앞에서" 연기하는 장면을 생성하도록 요청하면 됩니다.
-
----
 
 ## 방법 1: Veo 3로 그린 스크린 영상 생성하기
 
@@ -26,8 +22,6 @@ no shadows on the green background, professional studio look.
 - "even lighting, no shadows on background" 추가 (나중에 키잉 작업 쉽게)
 - 인물과 배경의 경계가 명확해야 함
 
----
-
 ## 방법 2: 키잉 작업으로 배경 교체
 
 Veo 3로 생성한 그린 스크린 영상에서 초록 배경을 제거하고 원하는 배경을 넣습니다.
@@ -43,8 +37,6 @@ Veo 3로 생성한 그린 스크린 영상에서 초록 배경을 제거하고 �
 3. 초록 배경 제거
 4. 원하는 배경 영상 또는 이미지 삽입
 5. 조명과 색조 맞추기
-
----
 
 ## 방법 3: Veo 3로 배경과 캐릭터 따로 생성 후 합성
 
@@ -65,11 +57,10 @@ confident pose, solid green background, studio lighting.
 - 캐릭터 영상을 위 레이어, 초록 배경 키잉
 - 캐릭터를 배경 위에 자연스럽게 배치
 
----
-
 ## 그린 스크린 활용 사례
 
 ### 사례 1: 뉴스 앵커 스타일
+
 ```
 A news anchor at a desk, solid green background,
 professional studio lighting, looking into camera,
@@ -78,28 +69,29 @@ formal business attire.
 → 배경을 뉴스 스튜디오 배경이나 지도로 교체
 
 ### 사례 2: 판타지 캐릭터 합성
+
 캐릭터를 그린 스크린으로 생성하고, 실제 촬영한 장소나 다른 Veo 3 영상 위에 합성
 
 ### 사례 3: 제품 발표 스타일
-발표자가 초록 배경 앞에 서 있는 영상 생성 → 배경에 제품 슬라이드나 브랜드 그래픽 삽입
 
----
+발표자가 초록 배경 앞에 서 있는 영상 생성 → 배경에 제품 슬라이드나 브랜드 그래픽 삽입
 
 ## 그린 스크린 팁
 
 ### 팁 1: 프롬프트에서 그린 색상 명확히
+
 단순히 "green background"보다 "chroma key green (#00B140)", "solid bright green background"처럼 구체적으로 명시하면 더 균일한 결과가 나옵니다.
 
 ### 팁 2: 그림자 최소화 요청
+
 ```
 even lighting, no shadows cast on the background,
 clean separation between subject and background
 ```
 
 ### 팁 3: 캐릭터 움직임 제한
-그린 스크린 키잉은 캐릭터가 많이 움직이면 경계선 처리가 어려워집니다. 비교적 정적인 장면에서 더 좋은 결과가 나옵니다.
 
----
+그린 스크린 키잉은 캐릭터가 많이 움직이면 경계선 처리가 어려워집니다. 비교적 정적인 장면에서 더 좋은 결과가 나옵니다.
 
 ## 캐릭터 일관성을 위한 그린 스크린 활용
 
@@ -111,8 +103,6 @@ clean separation between subject and background
 4. 편집 소프트웨어에서 각 장면마다 다른 배경 합성
 
 이 방법으로 캐릭터의 물리적 외모 변화를 최소화할 수 있습니다.
-
----
 
 ## 한계와 현실
 

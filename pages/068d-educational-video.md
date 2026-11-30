@@ -1,7 +1,5 @@
 > **지식을 시각화하는 AI 영상 — 설명 영상부터 기업 교육까지**
 
----
-
 ## 왜 교육 영상인가
 
 교육 영상은 개인 크리에이터뿐 아니라 기업·학교·기관에서 모두 수요가 높습니다.
@@ -13,8 +11,6 @@
 
 Veo 3는 강사나 전문가가 등장하는 씬, 개념을 시각화하는 씬, 시뮬레이션 씬 등을 현실감 있게 생성할 수 있습니다.
 
----
-
 ## 교육 영상의 구조 유형
 
 | 유형 | 설명 | 적합한 분야 |
@@ -23,8 +19,6 @@ Veo 3는 강사나 전문가가 등장하는 씬, 개념을 시각화하는 씬,
 | **시나리오형** | 실제 상황을 드라마처럼 연출 | 안전 교육, 고객 응대, 절차 교육 |
 | **개념 시각화형** | 추상 개념을 영상으로 표현 | 과학, 수학, 역사, 경제 |
 | **제품 시연형** | 제품이나 서비스 사용법 시연 | 마케팅, 앱 가이드, 사용 설명 |
-
----
 
 ## 템플릿 1 — 강사 프레젠테이션
 
@@ -53,8 +47,6 @@ clean corporate education environment, bright and professional.
 [Audio: ambient quiet office, marker sounds]
 ```
 
----
-
 ## 템플릿 2 — 직장 안전 교육 (시나리오형)
 
 **적합 용도:** 기업 안전 교육, 규정 준수 교육
@@ -78,8 +70,6 @@ low angle shot suggesting danger, slightly desaturated color,
 training video cautionary scene aesthetic.
 [Audio: tense ambient, subtle warning sound tone]
 ```
-
----
 
 ## 템플릿 3 — 과학 개념 시각화
 
@@ -115,8 +105,6 @@ clean black background making molecules clearly visible.
 [Audio: clean silent lab environment]
 ```
 
----
-
 ## 템플릿 4 — 역사·사회 개념 (역사 재현)
 
 **적합 용도:** 역사 유튜브 채널, 사회 교과 영상
@@ -143,8 +131,6 @@ documentary comparison style, educational framing.
 [Audio: left side has simple ambient nature, right side has modern city hum]
 ```
 
----
-
 ## 템플릿 5 — 제품·서비스 설명 영상
 
 **적합 용도:** 스타트업 설명 영상, 앱 소개, 마케팅 자료
@@ -169,8 +155,6 @@ the visual contrast from chaotic to calm is deliberate,
 product solution video style.
 [Audio: calm ambient, soft notification sounds, relaxed breathing]
 ```
-
----
 
 ## 교육 영상 프롬프트 공통 원칙
 
@@ -208,8 +192,6 @@ CapCut에서 직접 자막을 추가하는 것이 훨씬 정교합니다.
 "clean minimal background, out-of-focus neutral backdrop,
  no distracting elements in background"
 ```
-
----
 
 ## 교육 영상 편집 체크리스트
 

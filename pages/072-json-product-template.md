@@ -9,8 +9,6 @@
 
 많은 고급 향수, 음료, 시계, 자동차 광고가 인물 없이 제품만으로 강력한 영상을 만듭니다.
 
----
-
 ## 완전한 JSON 템플릿 코드블록
 
 다음은 모든 종류의 제품 광고에 적용할 수 있는 기본 템플릿입니다. 대괄호 `[...]` 부분을 실제 내용으로 채우세요.
@@ -46,8 +44,6 @@
 }
 ```
 
----
-
 ## 각 필드 작성 가이드
 
 ### `description` 필드 — 가장 중요
@@ -60,8 +56,6 @@
 
 작성 순서: **전체 형태 → 색상/재질 → 로고 위치 → 특별한 디테일**
 
----
-
 ### `camera` 필드 — 광고의 역동성 결정
 
 | 카메라 움직임 | 효과 | 적합한 제품 |
@@ -71,8 +65,6 @@
 | `macro detail sweep` | 질감과 장인정신 강조 | 고급 식품, 화장품 |
 | `pull back reveal` | 서프라이즈, 규모 공개 | 자동차, 전자제품 |
 | `floating overhead drone shot` | 자연스럽고 현대적 | 건강식품, 음료 |
-
----
 
 ### `elements` 필드 — 브랜드 세계관 구축
 
@@ -98,8 +90,6 @@
 "elements": ["amber liquid pour", "ice cubes", "condensation droplets", "oak barrel texture in background", "moody candlelight"]
 ```
 
----
-
 ## 어떤 제품에 사용할 수 있는가?
 
 이 템플릿은 **모든 소비재 제품**에 적용 가능합니다:
@@ -112,8 +102,6 @@
 | 식품 | 초콜릿, 커피, 건강식품 | elements, lighting, atmosphere |
 | 전자제품 | 이어폰, 스마트워치, 스피커 | style, camera, elements |
 | 자동차/차량 | 자동차, 바이크, 전기차 | location, camera, motion |
-
----
 
 ## 빠른 시작 체크리스트
 

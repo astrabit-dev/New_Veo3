@@ -2,8 +2,6 @@
 
 > **카메라 위치 하나가 영상의 감정을 바꿉니다**
 
----
-
 ## 카메라 앵글 완전 정리표
 
 | 앵글 | 영어 키워드 | 특징 | 감정 효과 | 주요 용도 |
@@ -19,11 +17,10 @@
 | POV | POV (point of view) shot | 1인칭 시점 | 몰입감, 현장감 | 게임, 액션, 공포 |
 | 오빗 | orbital / circular shot | 피사체 주위 원형 | 극적 강조 | 중요한 순간 |
 
----
-
 ## 각 앵글 상세 설명
 
 ### 아이레벨 (Eye Level)
+
 **키워드:** `eye level shot`, `neutral angle`, `natural perspective`
 
 가장 자연스러운 앵글입니다. 시청자가 캐릭터와 동등한 위치에서 보는 느낌. 뉴스, 다큐멘터리, 대화 장면에 많이 사용됩니다.
@@ -35,6 +32,7 @@ both in frame, professional lighting.
 ```
 
 ### 로우앵글 (Low Angle)
+
 **키워드:** `low angle shot`, `worm's eye view`, `looking up at`
 
 카메라가 낮은 위치에서 위를 향해 찍습니다. 피사체를 더 크고 강해 보이게 만듭니다.
@@ -47,6 +45,7 @@ dramatic and imposing.
 ```
 
 ### 하이앵글 (High Angle)
+
 **키워드:** `high angle shot`, `looking down at`, `aerial perspective`
 
 위에서 아래를 향해 찍습니다. 피사체를 작고 취약하게 만듭니다. 넓은 공간을 보여주기도 합니다.
@@ -59,6 +58,7 @@ emphasizing the loneliness.
 ```
 
 ### 버드아이 (Bird's Eye View)
+
 **키워드:** `bird's eye view`, `top-down shot`, `overhead shot`
 
 완전히 수직으로 내려다보는 시점입니다. 지도처럼 보이거나 신의 시점처럼 느껴집니다.
@@ -71,6 +71,7 @@ people and cars flowing like a living organism.
 ```
 
 ### OTS (Over The Shoulder)
+
 **키워드:** `over the shoulder shot`, `OTS`, `shoulder POV`
 
 한 캐릭터의 어깨 너머로 다른 캐릭터를 바라보는 앵글. 대화 장면에서 필수입니다.
@@ -82,6 +83,7 @@ switching between them, medium close-up of each face.
 ```
 
 ### 더치앵글 (Dutch Angle)
+
 **키워드:** `Dutch angle`, `canted angle`, `tilted camera`
 
 카메라가 수평을 벗어나 비스듬히 기울어진 앵글. 불안감이나 혼란을 표현합니다.
@@ -94,6 +96,7 @@ horror atmosphere.
 ```
 
 ### POV (Point of View)
+
 **키워드:** `POV shot`, `first-person perspective`, `subjective camera`
 
 캐릭터의 눈 위치에서 세상을 바라보는 앵글. 시청자를 영상 속으로 완전히 끌어들입니다.
@@ -104,8 +107,6 @@ POV shot of hands reaching out to open an ancient door,
 first-person perspective, slight camera sway,
 dim torchlight from behind.
 ```
-
----
 
 ## 카메라 움직임 키워드
 
@@ -121,8 +122,6 @@ dim torchlight from behind.
 | 핸드헬드 | handheld camera | 흔들리는 현장감 |
 | 스테디캠 | steadicam | 부드럽게 따라가기 |
 | 드론 | drone shot | 공중 이동 |
-
----
 
 ## 앵글과 움직임 조합 예시
 

@@ -1,7 +1,5 @@
 > **한 장으로 보는 Veo 3 핵심 — 인쇄해서 작업 공간에 붙여두세요**
 
----
-
 ## 모델 선택 기준
 
 | 상황 | 선택 | 크레딧 |
@@ -9,8 +7,6 @@
 | 새 아이디어 테스트 | Fast Mode (Veo 2) | ~15 |
 | SNS 콘텐츠 최종 완성 | Veo 3.1 Lite | ~40 |
 | 유튜브·클라이언트 납품 | Veo 3.1 고품질 | ~90 |
-
----
 
 ## 프롬프트 8요소 체크리스트
 
@@ -24,8 +20,6 @@
 □ 환경       — 장소, 날씨, 시간대
 □ 오디오     — [Audio: 환경음, 음악, 대사]
 ```
-
----
 
 ## 카메라 핵심 키워드
 
@@ -48,8 +42,6 @@ pan left/right  /  tilt up/down  /  tracking shot
 crane up  /  handheld  /  360 orbit
 ```
 
----
-
 ## 조명 공식
 
 | 원하는 분위기 | 키워드 |
@@ -60,8 +52,6 @@ crane up  /  handheld  /  360 orbit
 | 신비로운 | `practical lamp, long shadows, low-key lighting` |
 | 자연 다큐 | `overcast sky, natural light, no artificial source` |
 | SF·미래 | `neon accents, cool blue-green, bioluminescent` |
-
----
 
 ## 장르별 스타일 키워드
 
@@ -76,8 +66,6 @@ K-팝 MV        → K-pop music video aesthetic, idol performance
 SF·판타지       → sci-fi futuristic, epic fantasy, world-building scale
 ```
 
----
-
 ## 오디오 작성 공식
 
 ```
@@ -88,8 +76,6 @@ SF·판타지       → sci-fi futuristic, epic fantasy, world-building scale
 [Audio: forest birds at dawn, wind through leaves, footsteps on gravel]
 [Audio: no dialogue, tense ambient score, heartbeat-like bass pulse]
 ```
-
----
 
 ## 네거티브 프롬프팅 (자주 쓰는 Avoid)
 
@@ -107,8 +93,6 @@ SF·판타지       → sci-fi futuristic, epic fantasy, world-building scale
 [Avoid: background noise, muffled dialogue, volume spike]
 ```
 
----
-
 ## 트러블슈팅 빠른 참조
 
 | 증상 | 해결 |
@@ -119,8 +103,6 @@ SF·판타지       → sci-fi futuristic, epic fantasy, world-building scale
 | 캐릭터 불일치 | 동일 묘사 블록 복붙 + 참조 이미지 사용 |
 | 불필요한 텍스트 | `[Avoid: text overlay, subtitles]` |
 | 생성 거부 | 실제 인물 제거, 표현 순화, 길이 200자 이내로 |
-
----
 
 ## AI 도구 스택 한눈에
 
@@ -133,8 +115,6 @@ BGM       → Suno (일 5곡 무료)
 편집       → CapCut (무료)
 ```
 
----
-
 ## 크레딧 절약 3원칙
 
 ```
@@ -142,8 +122,6 @@ BGM       → Suno (일 5곡 무료)
 2. SNS 콘텐츠는 Veo 3.1 Lite로 완결 (고품질과 체감 차이 작음)
 3. 성공한 프롬프트는 반드시 저장해 재사용
 ```
-
----
 
 ## 모바일 빠른 시작
 
@@ -153,8 +131,6 @@ BGM       → Suno (일 5곡 무료)
 3. Flow에서 Veo 3.1 Lite 선택 → 생성 → 갤러리 저장
 4. CapCut 앱 → 새 프로젝트 (9:16) → 편집 → 업로드
 ```
-
----
 
 ## 월 1,000 크레딧 권장 배분
 

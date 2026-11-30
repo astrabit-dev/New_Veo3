@@ -8,8 +8,6 @@ TikTok과 YouTube Shorts는 사실상 동일한 소비 방식을 가지고 있�
 
 이 두 플랫폼에서의 성공 공식은 **빠른 훅 + 완주율 극대화**입니다.
 
----
-
 ## 9:16 세로형 비율 설정법
 
 VEO 3 (Google Flow)에서 영상을 생성할 때:
@@ -31,8 +29,6 @@ VEO 3 (Google Flow)에서 영상을 생성할 때:
 - `portrait orientation, strong vertical movement`
 - `close-up favoring vertical space`
 
----
-
 ## 8초 안에 훅 만드는 공식
 
 TikTok 알고리즘은 **완주율**을 가장 중요하게 봅니다. 8초짜리 영상을 끝까지 보게 만들려면 처음 1-2초에 강렬한 훅이 필요합니다.
@@ -47,8 +43,6 @@ TikTok 알고리즘은 **완주율**을 가장 중요하게 봅니다. 8초짜�
 | 질문 유도 | "이게 뭐지?" 하는 궁금증 | "extremely close shot of unknown object" |
 | 감각적 자극 | ASMR 소리나 시각 | "giant knife enters frame from above" |
 
----
-
 ## 트렌드 활용법
 
 TikTok은 트렌드의 플랫폼입니다. 현재 인기 있는 오디오, 포맷, 챌린지를 VEO 3 영상에 접목하는 전략:
@@ -62,8 +56,6 @@ TikTok은 트렌드의 플랫폼입니다. 현재 인기 있는 오디오, 포�
 - Day-in-life 포맷 → 빅풋 브이로그 (챕터 51 참조)
 - "Is this real?" 포맷 → 다큐 스타일 (챕터 56 참조)
 
----
-
 ## 해시태그 전략
 
 TikTok 해시태그는 **발견성**을 높입니다:
@@ -73,8 +65,6 @@ TikTok 해시태그는 **발견성**을 높입니다:
 - 중형 태그 2-3개 (1M-100M): `#aiart`, `#veo3`, `#shortfilm`
 - 소형 태그 2-3개 (100K 이하): 특정 주제 태그 `#crystalasmr`, `#bigfootvlog`
 
----
-
 ## 최적화된 프롬프트 예시: TikTok용
 
 ### 예시: 틱톡 바이럴 ASMR 세로형 영상
@@ -82,8 +72,6 @@ TikTok 해시태그는 **발견성**을 높입니다:
 ```
 Vertical 9:16 format. Extreme close-up macro shot of a giant perfect sphere made of crystallized ocean water — deep blue at the core shifting to transparent ice blue at the edges — sitting on a clean white surface. From the top of frame, a large silver kitchen knife descends slowly and deliberately. The knife begins to cut through the crystal sphere from the top — the cutting creates an incredibly satisfying crackling and crystalline shattering sound, like thousands of tiny bells breaking at once. As the sphere splits in half, the interior reveals a miniature ocean scene — tiny waves, bioluminescent plankton, deep blue gradient. The two halves slowly separate to reveal the interior. Extreme macro detail, every crack and facet visible. Audio: the crystalline cut sound is the entire audio focus — sharp, satisfying, layered. No music. No voice. Bright clean studio lighting, pure white background. Hyper-real, 8K, made for vertical viewing, total runtime 8 seconds.
 ```
-
----
 
 ## Shorts vs TikTok 미묘한 차이
 

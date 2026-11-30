@@ -1,7 +1,5 @@
 > **무엇을 원하는지만큼, 무엇을 원하지 않는지를 명확히 하면 결과물이 달라집니다**
 
----
-
 ## 네거티브 프롬프팅이란
 
 프롬프트는 보통 "원하는 것"을 서술합니다. 하지만 AI는 때때로 원치 않는 요소를 만들어냅니다.
@@ -12,8 +10,6 @@
 - 진지한 장면인데 엉뚱한 배경 오브젝트 등장
 
 **네거티브 프롬프팅(Negative Prompting)**은 이처럼 원하지 않는 요소를 명시적으로 제거하는 기술입니다.
-
----
 
 ## Veo 3에서 네거티브 프롬프팅이 작동하는 방식
 
@@ -36,8 +32,6 @@ Veo 3는 전용 네거티브 프롬프트 입력 필드를 따로 제공하지 �
 ```
 
 두 방법 모두 작동하며, **복잡한 프롬프트에는 [Avoid] 블록 방식이 더 명확합니다.**
-
----
 
 ## 가장 많이 쓰이는 네거티브 키워드
 
@@ -77,8 +71,6 @@ Veo 3는 전용 네거티브 프롬프트 입력 필드를 따로 제공하지 �
 | 대사 발음 오류 | `muffled dialogue, unclear speech` |
 | 갑작스러운 음량 변화 | `audio pop, volume spike` |
 
----
-
 ## 실전 예시: 네거티브 프롬프팅 전후 비교
 
 ### 예시 1 — 기업 광고 영상
@@ -103,8 +95,6 @@ medium shot, stable camera.
         camera shake, cluttered background]
 ```
 
----
-
 ### 예시 2 — 공포 영상
 
 **네거티브 없는 프롬프트:**
@@ -125,8 +115,6 @@ horror film aesthetic, oppressive silence.
         camera movement, cheerful music, cartoon style]
 ```
 
----
-
 ### 예시 3 — 자연 다큐멘터리
 
 **네거티브 없는 프롬프트:**
@@ -146,8 +134,6 @@ BBC Earth documentary aesthetic, photorealistic.
 [Avoid: CGI look, artificial lighting, saturated colors,
         dramatic music, any human presence]
 ```
-
----
 
 ## 장르별 핵심 네거티브 키워드 모음
 
@@ -186,8 +172,6 @@ BBC Earth documentary aesthetic, photorealistic.
         anachronistic elements, modern urban backgrounds]
 ```
 
----
-
 ## 네거티브 프롬프팅의 한계
 
 네거티브 프롬프팅은 강력하지만 만능은 아닙니다.
@@ -204,8 +188,6 @@ BBC Earth documentary aesthetic, photorealistic.
 
 > **핵심 원칙:** 네거티브 프롬프팅은 "원하는 것을 더 명확히 하는 보조 도구"입니다. 포지티브 프롬프트가 탄탄해야 효과가 극대화됩니다.
 
----
-
 ## 프롬프트 작성 순서 권장안
 
 1. **포지티브 묘사 먼저** — 캐릭터, 배경, 카메라, 조명, 오디오를 충분히 서술
@@ -213,8 +195,6 @@ BBC Earth documentary aesthetic, photorealistic.
 3. **문제 식별** — 결과물에서 원치 않는 요소를 구체적으로 파악
 4. **[Avoid] 블록 추가** — 확인된 문제 요소를 키워드로 변환
 5. **재생성 비교** — 변경 전후 결과물을 비교해 효과 확인
-
----
 
 ## 요약
 

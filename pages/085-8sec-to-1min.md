@@ -4,8 +4,6 @@
 
 **8클립 = 완전한 이야기**라는 공식을 배우면, 어떤 콘텐츠도 체계적으로 만들 수 있습니다.
 
----
-
 ## 8개 클립의 역할 분담
 
 ### 기본 구조: 도입-전개-클라이맥스-엔딩
@@ -20,8 +18,6 @@
 | 클립 6 | 3막 | 클라이맥스 | 극적 앵글, 동적 움직임 | 가장 임팩트 있는 순간 |
 | 클립 7 | 3막 | 해결 / 반전 | 미디엄샷 | 결과 보여주기 |
 | 클립 8 | 3막 | 엔딩 / 여운 | 와이드샷 또는 의미 있는 클로즈업 | 감정적 마무리 |
-
----
 
 ## 실전 예시: "마법 학교의 첫날" 1분 영상
 
@@ -67,8 +63,6 @@ Medium shot of the entire classroom bathed in the girl's golden light, every fac
 Wide shot looking out from a tower window at dusk — the academy stretches below. Two figures are seen at a distance on an outdoor balcony: the girl and the intimidating student, now clearly talking. The girl's small blue familiar drifts out the window and joins them. The camera slowly pulls back. The academy glows warmly against the darkening sky. The music swells softly and fades.
 ```
 
----
-
 ## 외부 편집 툴 연계 워크플로우
 
 ### CapCut에서 8클립 연결하기
@@ -80,8 +74,6 @@ Wide shot looking out from a tower window at dusk — the academy stretches belo
 5. 자막이 필요하면 텍스트 추가
 6. 색보정 (LUT 필터로 전체 통일감)
 7. 내보내기: 1080×1920 (세로) 또는 1920×1080 (가로), H.264
-
----
 
 ## 배경음악 추가하기
 

@@ -2,15 +2,11 @@
 
 > **당신의 영상에 어울리는 스타일을 찾아보세요**
 
----
-
 ## 스타일이란 무엇인가
 
 비주얼 스타일은 영상의 전반적인 "느낌"을 결정합니다. 색감, 질감, 선의 형태, 빛의 방식 — 이 모든 것이 합쳐져 스타일을 만듭니다.
 
 Veo 3는 다양한 시각적 스타일을 이해하고 구현합니다. 각 스타일의 핵심 키워드를 알면, 원하는 분위기를 쉽게 프롬프트로 표현할 수 있습니다.
-
----
 
 ## 스타일 1: 시네마틱 영화 필름
 
@@ -32,8 +28,6 @@ warm amber street lights reflecting on wet cobblestones,
 noir atmosphere, anamorphic lens flare.
 ```
 
----
-
 ## 스타일 2: 픽사 / 디즈니 3D 애니메이션
 
 **느낌:** 픽사 영화처럼 밝고 따뜻한 3D 애니메이션
@@ -53,8 +47,6 @@ Pixar 3D animation style, vibrant colors,
 expressive big eyes, playful camera movement,
 warm golden lighting filtering through giant alien leaves.
 ```
-
----
 
 ## 스타일 3: 2D 애니메이션
 
@@ -77,8 +69,6 @@ sakura petals swirling in the wind,
 warm afternoon light, emotional and beautiful.
 ```
 
----
-
 ## 스타일 4: SF / 사이버펑크
 
 **느낌:** 미래 도시, 네온 빛, 기술과 인간의 충돌
@@ -100,8 +90,6 @@ cyberpunk aesthetic, dark and atmospheric,
 high contrast neon blue and pink.
 ```
 
----
-
 ## 스타일 5: 거친 전쟁 드라마 (Gritty War Drama)
 
 **느낌:** 실감나고 거친 전쟁 영화 스타일 (1917, 플래툰 등)
@@ -121,8 +109,6 @@ gritty war film aesthetic, desaturated color palette,
 smoke and dust filling the air, handheld shaky camera,
 debris falling, tense and visceral atmosphere.
 ```
-
----
 
 ## 스타일 6: 판타지 서사 (Fantasy Epic)
 
@@ -144,8 +130,6 @@ dramatic golden and purple lighting,
 ancient stone architecture, mystical atmosphere.
 ```
 
----
-
 ## 스타일 7: 자연 다큐멘터리
 
 **느낌:** BBC 자연 다큐처럼 사실적이고 아름다운 자연
@@ -163,8 +147,6 @@ nature documentary style, telephoto lens,
 golden afternoon light, pristine snow,
 BBC Earth aesthetic, breathtaking and serene.
 ```
-
----
 
 ## 스타일 8: 빈티지 / 레트로
 
@@ -184,8 +166,6 @@ heavy film grain, slight vignette on edges,
 nostalgic and joyful atmosphere, Kodachrome color palette.
 ```
 
----
-
 ## 스타일 9: 미니멀리즘
 
 **느낌:** 단순하고 깨끗한 화면 구성
@@ -202,8 +182,6 @@ minimalist composition, vast empty sky,
 negative space, clean and peaceful,
 soft natural light, low saturation.
 ```
-
----
 
 ## 스타일 선택 가이드
 

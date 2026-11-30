@@ -2,8 +2,6 @@
 
 > **움직이는 것들이 영상을 살아있게 만듭니다**
 
----
-
 ## 모션 섹션이란
 
 모션은 장면 안에서 카메라 외의 요소들이 어떻게 움직이는지를 묘사합니다. 캐릭터의 세부 동작, 환경의 자연스러운 움직임, 특수 효과의 움직임 등을 포함합니다.
@@ -11,8 +9,6 @@
 행동(Action) 섹션이 "캐릭터가 무엇을 하는가"를 묘사한다면, 모션(Motion) 섹션은 "주변의 모든 것이 어떻게 움직이는가"를 묘사합니다.
 
 좋은 모션 묘사는 영상에 깊이와 현실감을 더합니다.
-
----
 
 ## 모션 유형별 분류
 
@@ -53,8 +49,6 @@ snow swirling in the wind (눈이 바람에 소용돌이치는)
 ash falling like snowflakes (눈꽃처럼 떨어지는 재)
 ```
 
----
-
 ### 캐릭터 세부 모션
 
 **의상:**
@@ -71,8 +65,6 @@ fingers nervously tapping (손가락이 긴장하여 두드리는)
 eyes scanning slowly left to right (눈이 천천히 좌우를 훑는)
 ```
 
----
-
 ### 마법/판타지 모션
 
 ```
@@ -83,8 +75,6 @@ portal shimmering and rippling (포탈이 흔들리며 물결치는)
 glowing particles orbiting the character (빛나는 입자가 캐릭터 주위를 도는)
 ```
 
----
-
 ### SF/기계 모션
 
 ```
@@ -93,8 +83,6 @@ holographic displays flickering (홀로그래픽 디스플레이가 깜박이는
 drone blades spinning (드론 날개가 돌아가는)
 engine exhaust billowing (엔진 배기가 물결치는)
 ```
-
----
 
 ## 모션의 속도 표현
 
@@ -124,8 +112,6 @@ in sync with the music (음악에 맞춰)
 with hypnotic regularity (최면처럼 규칙적으로)
 ```
 
----
-
 ## 모션 없이 vs 모션 있는 프롬프트 비교
 
 **모션 없음:**
@@ -143,8 +129,6 @@ distant branches swaying in the canopy above
 ```
 
 모션 묘사를 추가하면 정지 이미지 같은 장면이 살아 숨쉬는 영상으로 변합니다.
-
----
 
 ## 환경과 모션의 조화
 

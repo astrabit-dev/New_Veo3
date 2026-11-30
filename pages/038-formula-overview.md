@@ -2,8 +2,6 @@
 
 > **8요소 공식 한눈에 보기**
 
----
-
 ## 8요소 공식 전체 구조
 
 ```
@@ -12,11 +10,10 @@
 
 이 공식의 아름다움은 단순함에 있습니다. 8개의 칸을 채우면 완성된 프롬프트가 만들어집니다.
 
----
-
 ## 각 요소 한눈에 보기
 
 ### 요소 1: 캐릭터 (Character)
+
 **"누가"**
 
 영상의 주인공. 외모, 나이, 성별, 복장, 표정 등을 구체적으로 묘사합니다.
@@ -26,9 +23,8 @@
 - `A golden retriever puppy with floppy ears`
 - `An ancient stone golem, cracked and mossy`
 
----
-
 ### 요소 2: 행동 (Action)
+
 **"무엇을 하는가"**
 
 캐릭터가 하는 동작, 행동, 반응을 동사 중심으로 묘사합니다.
@@ -38,9 +34,8 @@
 - `runs at full speed through the forest`
 - `slowly turns and looks directly at the camera`
 
----
-
 ### 요소 3: 카메라 앵글 (Camera Angle)
+
 **"어떻게 찍는가"**
 
 카메라의 위치, 각도, 움직임을 지정합니다.
@@ -50,9 +45,8 @@
 - `wide aerial shot from above`
 - `slow dolly forward, low angle`
 
----
-
 ### 요소 4: 조명 (Lighting)
+
 **"어떤 빛인가"**
 
 빛의 색상, 방향, 강도, 종류를 설명합니다.
@@ -62,9 +56,8 @@
 - `neon pink and blue lighting`
 - `dramatic single spotlight from above`
 
----
-
 ### 요소 5: 장르/스타일 (Genre/Style)
+
 **"어떤 분위기인가"**
 
 영상의 전반적인 미학적 스타일을 정의합니다.
@@ -74,9 +67,8 @@
 - `Pixar 3D animation`
 - `dark fantasy epic`
 
----
-
 ### 요소 6: 모션 (Motion)
+
 **"무엇이 움직이는가"**
 
 환경이나 캐릭터의 세부 움직임을 묘사합니다.
@@ -86,9 +78,8 @@
 - `leaves swirling in a vortex`
 - `smoke drifting lazily upward`
 
----
-
 ### 요소 7: 환경 (Environment)
+
 **"어디에 있는가"**
 
 장소, 날씨, 시간, 주변 요소들을 묘사합니다.
@@ -98,9 +89,8 @@
 - `crowded Tokyo street at night`
 - `abandoned Gothic cathedral`
 
----
-
 ### 요소 8: 색상 팔레트 (Color Palette)
+
 **"어떤 색인가"**
 
 전반적인 색조와 분위기를 정의하는 색상을 지정합니다.
@@ -109,8 +99,6 @@
 - `warm golden and amber tones`
 - `cold blue and grey palette`
 - `high contrast black and white with red accents`
-
----
 
 ## 공식 완전 예시
 
@@ -142,8 +130,6 @@ from a distant lighthouse.
 her steady breathing, distant foghorn]
 ```
 
----
-
 ## 8요소 중 반드시 넣어야 할 것 vs 선택사항
 
 **필수 요소 (결과에 큰 영향):**
@@ -159,8 +145,6 @@ her steady breathing, distant foghorn]
 8. 색상 팔레트
 
 처음에는 4가지 필수 요소로 시작하고, 익숙해질수록 나머지 4가지를 추가하세요.
-
----
 
 ## 다음 챕터들의 구성
 

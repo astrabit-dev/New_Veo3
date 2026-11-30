@@ -24,11 +24,10 @@
 | 천천히 | 빠른 장면보다 천천히가 더 무섭다 | "camera slowly creeps forward" |
 | 공간의 위협 | 공간 자체가 위협적으로 느껴지도록 | "every doorway is an unknown" |
 
----
-
 ## 완성 예시 1: 빈 집 탐색 장면
 
 ### 시나리오
+
 밤중에 오래된 빈 집에 혼자 들어간 인물이 손전등 하나만으로 집 안을 탐색하는 장면입니다.
 
 ### 전체 프롬프트
@@ -37,11 +36,10 @@
 A young woman in her 20s explores an abandoned house at 2am, armed only with a small flashlight that creates a narrow cone of white light in the total darkness. She moves slowly through a hallway, the beam of light sweeping across peeling wallpaper with faded floral patterns, a broken mirror on the wall that reflects her light back distorted, and a staircase at the end of the hall. Her breathing is controlled but audible. The camera follows close behind her at shoulder height, slightly unsteady. As she reaches the foot of the stairs, she stops. The flashlight beam catches something at the top of the stairs — a rocking chair, slowly rocking on its own. No wind. No explanation. She stands very still. The rocking chair slows to a stop. Silence. The only sounds are her soft breathing and the distant settling creaks of the old house. She takes one step up the stairs. Then, from the room to her left — a room she already passed — comes the sound of something heavy dragging across the floor, slowly. She freezes. Camera holds on a tight close-up of her face: eyes wide, jaw clenched, deciding. Dutch angle. Deep shadows on all sides. The light flickers once.
 ```
 
----
-
 ## 완성 예시 2: 거울 속 존재 장면
 
 ### 시나리오
+
 거울 앞에서 일상적인 행동을 하던 인물이 자신의 반영이 따라 하지 않는다는 것을 깨닫는 장면입니다.
 
 ### 전체 프롬프트
@@ -50,11 +48,10 @@ A young woman in her 20s explores an abandoned house at 2am, armed only with a s
 A man stands at a bathroom sink at night, washing his hands, the only light a single bulb above the mirror that creates harsh shadows under his eyes and chin. He dries his hands, looks up at his reflection. Normal. He turns to leave. His reflection does not turn. It remains facing forward, watching him. He stops. Turns back slowly. His reflection is completely still, staring at him from the mirror with the same face but completely different eyes — calm, unblinking, faintly smiling where he is not. He raises his right hand slowly. His reflection raises its left — mirroring correctly. He exhales. Then he lowers his hand. His reflection keeps its hand raised. The camera is positioned beside the mirror at a low angle, capturing both the man and his reflection at the same time, making it unclear which one the viewer is watching. The bathroom is narrow and claustrophobic. Sound: the drip of the tap, the hum of the light bulb, and then — from inside the mirror — the faint sound of breathing that is not his. He reaches out and touches the mirror surface. It ripples like water. Extreme slow motion on the ripple. Horror. Dread. No music.
 ```
 
----
-
 ## 완성 예시 3: 밀림 추격 장면
 
 ### 시나리오
+
 밤의 울창한 밀림을 전력으로 뛰어가는 인물의 POV 추격 장면입니다. 무엇이 쫓는지 보이지 않습니다.
 
 ### 전체 프롬프트
@@ -62,8 +59,6 @@ A man stands at a bathroom sink at night, washing his hands, the only light a si
 ```
 Frantic first-person POV footage of someone running at full speed through a dense tropical jungle at night. The person holds a phone for light — the screen barely illuminates a few feet ahead, showing roots, wet leaves, undergrowth flashing past in a blur. The breathing is ragged and desperate, every exhale a half-suppressed scream. Branches whip against the camera. The runner stumbles, falls — camera hits the ground, showing wet mud and leaves from ground level, then scrambles upright. Behind them, through the trees, something moves — fast, large, silent. Not a person. Not an animal. Just a presence in the dark, moving between the trees at impossible speed, always staying just out of the light. The runner does not look back. The sounds: pounding footsteps, the wet slap of leaves, the frantic breathing — and beneath all of it, growing louder, a low vibration in the air that is not quite a sound, felt more than heard. A root catches the runner's foot — they go down hard — camera pointing straight up at the jungle canopy, stars visible through the leaves high above. Everything goes still. The footsteps stop. Silence. Then — directly above the camera — a shadow passes between the stars. Blackout.
 ```
-
----
 
 ## 공포 장면 핵심 키워드
 

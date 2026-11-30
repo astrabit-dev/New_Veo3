@@ -1,7 +1,5 @@
 > **그대로 붙여 넣고 숫자와 대상을 바꿔 쓰세요. 각 항목은 공식 문서의 6요소 구조를 따릅니다.**
 
----
-
 ## A. 제품·광고 (1~6)
 
 **1. 제품 회전**
@@ -242,16 +240,12 @@ Change the lighting to warm sunset. Keep everything else the same.
 Make the background a quiet snowy street at night. Keep everything else the same.
 ```
 
----
-
 ## 템플릿을 쓸 때의 원칙
 
 - `No text`, `No dialogue`를 기본으로 붙입니다. 필요할 때만 뺍니다.
 - 컷이 여러 개면 `One continuous shot`을 명시합니다.
 - 숫자(초, 장수)는 프롬프트보다 요청 파라미터로 지정하는 편이 정확합니다.
 - 브랜드명·실명·연락처는 넣지 않습니다. 템플릿을 공유할 때도 그대로 익명 상태를 유지하세요.
-
----
 
 ### 참고한 공식 문서
 

@@ -2,17 +2,14 @@
 
 > **색은 감정의 언어입니다**
 
----
-
 ## 색상 팔레트가 왜 마지막인가
 
 8요소 공식의 마지막 요소인 색상 팔레트는 영상의 "마무리 터치"입니다. 앞의 7가지 요소가 장면의 구조를 만든다면, 색상 팔레트는 그 장면에 감정의 물감을 입힙니다.
 
----
-
 ## 기본 색상 팔레트 유형
 
 ### 따뜻한 황금 팔레트 (Warm Golden Palette)
+
 ```
 키워드: warm golden tones, amber and orange palette,
         golden warmth, sun-kissed colors, earthy warm hues
@@ -29,6 +26,7 @@ rich earthy warmth, reminiscent of old photographs
 ```
 
 ### 차가운 파란 팔레트 (Cool Blue Palette)
+
 ```
 키워드: cool blue palette, icy tones, steel grey and blue,
         cold clinical colors, arctic palette
@@ -39,6 +37,7 @@ rich earthy warmth, reminiscent of old photographs
 ```
 
 ### 낮은 채도 뮤트 팔레트 (Muted Desaturated Palette)
+
 ```
 키워드: muted color palette, desaturated, low saturation,
         washed out colors, soft muted tones, faded palette
@@ -49,6 +48,7 @@ rich earthy warmth, reminiscent of old photographs
 ```
 
 ### 고대비 네온 팔레트 (High Contrast Neon Palette)
+
 ```
 키워드: neon color palette, high contrast neon,
         vibrant neon accents, cyberpunk colors,
@@ -60,6 +60,7 @@ rich earthy warmth, reminiscent of old photographs
 ```
 
 ### 흑백 모노크롬 (Monochrome)
+
 ```
 키워드: black and white, monochrome, grayscale,
         film noir black and white, high contrast B&W
@@ -69,6 +70,7 @@ rich earthy warmth, reminiscent of old photographs
 ```
 
 ### 파스텔 팔레트 (Pastel Palette)
+
 ```
 키워드: pastel colors, soft pastels, powder pink and blue,
         dreamy pastels, light airy palette
@@ -79,6 +81,7 @@ rich earthy warmth, reminiscent of old photographs
 ```
 
 ### 보석빛 팔레트 (Jewel Tones)
+
 ```
 키워드: jewel tones, rich saturated colors,
         deep emerald and sapphire, luxurious colors
@@ -87,8 +90,6 @@ rich earthy warmth, reminiscent of old photographs
 감정: 고급스러움, 풍요, 왕실, 마법
 적합한 장면: 판타지, 고급 브랜드, 역사물
 ```
-
----
 
 ## 색상과 감정의 심리학
 
@@ -104,8 +105,6 @@ rich earthy warmth, reminiscent of old photographs
 | 검정 | 권력, 미스터리, 죽음, 세련됨 |
 | 흰색 | 순수함, 빈 공간, 차가움 |
 | 금색 | 고급, 신성, 성공 |
-
----
 
 ## 영화별 시그니처 팔레트
 
@@ -127,8 +126,6 @@ rich earthy warmth, reminiscent of old photographs
 "Schindler's List desaturated except red"
 → 흑백 위에 하나의 강렬한 색 강조
 ```
-
----
 
 ## 색상 팔레트 프롬프트 작성 팁
 
@@ -155,8 +152,6 @@ and cold blue background shadows"
 "color palette reminiscent of Rembrandt oil paintings —
 deep shadows, golden light accents"
 ```
-
----
 
 ## 색상 팔레트 없을 때 vs 있을 때
 

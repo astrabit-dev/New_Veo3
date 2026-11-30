@@ -24,11 +24,10 @@
 | 사운드 | 현장 소리 중심 | "ambient natural sound", "no music" |
 | 편집 느낌 | 찾아낸 듯한 리얼함 | "documentary style", "raw footage feel" |
 
----
-
 ## 완성 예시 1: 야생 동물 다큐
 
 ### 시나리오
+
 눈 덮인 산속에서 눈표범이 먹이를 사냥하기 위해 조심스럽게 이동하는 장면을 담은 자연 다큐멘터리 스타일의 영상입니다.
 
 ### 전체 프롬프트
@@ -45,11 +44,10 @@ Documentary-style footage of a snow leopard moving silently along a narrow rocky
 - **BBC-style narrator**: 다큐 내레이션 스타일 지정
 - **"cold blue-grey color palette"**: 히말라야의 차갑고 황량한 느낌을 색으로 설정
 
----
-
 ## 완성 예시 2: 도시 사람들 다큐
 
 ### 시나리오
+
 서울의 새벽 시장에서 하루를 시작하는 상인들의 모습을 담은 인문 다큐멘터리 스타일의 영상입니다.
 
 ### 전체 프롬프트
@@ -65,8 +63,6 @@ Documentary-style footage at a bustling traditional Korean market at 4am as merc
 - **"respectful distance at eye level"**: 인물 다큐의 윤리적 접근 방식
 - **구체적인 소리 디테일**: "slap of fish on ice", "rustling of packaging"으로 청각 현실감 부여
 - **"radio playing old ballads softly"**: 배경의 작은 디테일이 영상의 깊이를 더함
-
----
 
 ## 다큐 스타일 프롬프트 키워드 모음
 

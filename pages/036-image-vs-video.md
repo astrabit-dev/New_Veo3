@@ -2,15 +2,11 @@
 
 > **Midjourney를 써본 분이라면 반드시 읽어야 할 챕터**
 
----
-
 ## 이미지 AI를 사용해본 분에게
 
 Midjourney, DALL-E, Stable Diffusion 같은 이미지 생성 AI를 사용해본 분이라면, 비슷한 방식으로 Veo 3를 사용하려는 유혹이 있을 것입니다.
 
 하지만 영상 프롬프트는 이미지 프롬프트와 근본적으로 다릅니다. 이 차이를 이해하지 못하면 Veo 3에서 실망스러운 결과를 얻게 됩니다.
-
----
 
 ## 핵심 차이 3가지
 
@@ -54,13 +50,12 @@ each step deliberate and tired"
 
 이미지에는 소리가 없습니다. 영상은 청각적 차원을 포함합니다. Veo 3 프롬프트에는 오디오 설명을 추가할 수 있고, 이것이 영상의 몰입감을 크게 높입니다.
 
----
-
 ## 이미지 프롬프트를 영상 프롬프트로 전환하는 방법
 
 이미지 프롬프트가 있다면 다음 3단계로 영상 프롬프트로 변환하세요.
 
 ### Step 1: 정적 묘사 → 동적 묘사
+
 ```
 이미지: "A samurai in the rain"
 영상: "A samurai stands motionless in the rain,
@@ -70,19 +65,19 @@ each step deliberate and tired"
 ```
 
 ### Step 2: 카메라 정보 추가
+
 ```
 영상 + 카메라: "...medium shot, slow zoom in,
               camera slightly rotating clockwise"
 ```
 
 ### Step 3: 오디오 추가
+
 ```
 영상 + 카메라 + 오디오:
 "[Audio: heavy rain, distant thunder,
 sword humming faintly, samurai's controlled breathing]"
 ```
-
----
 
 ## 이미지 vs 영상 프롬프트 비교표
 
@@ -95,11 +90,10 @@ sword humming faintly, samurai's controlled breathing]"
 | 감정 | 시각으로만 | 시각+청각으로 표현 |
 | 클라이맥스 | 없음 | 시작-전개-끝 있음 |
 
----
-
 ## 영상 프롬프트의 특별한 요소들
 
 ### 속도와 페이스
+
 ```
 slow motion (슬로우모션)
 fast-paced (빠른 템포)
@@ -108,6 +102,7 @@ real-time (실시간)
 ```
 
 ### 전환과 흐름
+
 ```
 starting from..., then moving to...
 (시작은...그리고 이동하면서...)
@@ -116,13 +111,12 @@ gradually becoming... (점점...)
 ```
 
 ### 시간 표시
+
 ```
 at dawn (새벽에)
 as the sun sets (해가 지면서)
 over the course of the scene (장면이 진행되면서)
 ```
-
----
 
 ## 이미지 AI 사용자를 위한 적응 팁
 

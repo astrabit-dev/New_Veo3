@@ -1,7 +1,5 @@
 Google Veo 3를 더 깊이 배우고 최신 정보를 얻을 수 있는 리소스 모음입니다.
 
----
-
 ## 공식 링크
 
 | 이름 | URL | 설명 |
@@ -11,8 +9,6 @@ Google Veo 3를 더 깊이 배우고 최신 정보를 얻을 수 있는 리소�
 | Gemini | gemini.google.com | Gemini를 통한 Veo 3 접속 |
 | Google AI Studio | aistudio.google.com | Google AI 도구 및 API 모음 |
 | Google One AI Premium | one.google.com | Flow 포함 구독 플랜 안내 |
-
----
 
 ## Reddit 커뮤니티
 
@@ -30,8 +26,6 @@ Reddit은 Veo 3 최신 팁, 결과물 공유, 질문/답변이 가장 활발한 
 - 검색 시 `site:reddit.com Veo 3 prompt`로 구글 검색하면 최신 실전 프롬프트 발견 가능
 - 결과물 공유 시 프롬프트를 함께 올리면 업보트와 피드백을 더 많이 받음
 
----
-
 ## Discord 서버
 
 | 서버 | 특징 |
@@ -43,8 +37,6 @@ Reddit은 Veo 3 최신 팁, 결과물 공유, 질문/답변이 가장 활발한 
 
 > Discord 서버는 검색 엔진보다 `disboard.org`에서 "AI video", "Veo 3"로 검색하면 최신 활성 서버를 찾을 수 있습니다.
 
----
-
 ## 국내 커뮤니티
 
 | 플랫폼 | 위치/방법 | 특징 |
@@ -53,8 +45,6 @@ Reddit은 Veo 3 최신 팁, 결과물 공유, 질문/답변이 가장 활발한 
 | 디시인사이드 AI 갤러리 | dcinside.com → AI 갤러리 | AI 생성 결과물 공유, 빠른 업데이트 정보 |
 | 카카오오픈채팅 — 인공지능 정보공유 | open.kakao.com/o/s4OEqBai | 저자 직접 운영. Veo 3 한국 사용자 소통 창구 |
 | 네이버 카페 — AI 크리에이터 | 네이버 카페 검색 "AI 영상" | 한국어 튜토리얼 및 공동 학습 |
-
----
 
 ## 참고할 YouTube 채널
 
@@ -75,8 +65,6 @@ Reddit은 Veo 3 최신 팁, 결과물 공유, 질문/답변이 가장 활발한 
 | Veo 3 튜토리얼 채널 | 유튜브 "Veo 3 사용법" | 한국어 단계별 가이드, 최신 기능 빠른 소개 |
 | AI 영상 제작 채널 | 유튜브 "AI 영상 만들기" | 실전 제작 사례, 수익화 경험담 |
 | 프롬프트 엔지니어링 채널 | 유튜브 "프롬프트 작성법" | AI 프롬프트 고급 기법, 다양한 도구 활용법 |
-
----
 
 ## 유용한 보조 도구
 
@@ -115,8 +103,6 @@ Reddit은 Veo 3 최신 팁, 결과물 공유, 질문/답변이 가장 활발한 
 | ChatGPT | 프롬프트 변형 및 확장, 영어 프롬프트 교정 |
 | Google Gemini | Google Flow와 같은 생태계, 프롬프트 최적화 |
 
----
-
 ## 최신 정보 구독 방법
 
 ### 뉴스레터
@@ -143,8 +129,6 @@ Reddit은 Veo 3 최신 팁, 결과물 공유, 질문/답변이 가장 활발한 
 - **Google AI 블로그**: blog.google/technology/ai
 - **Google Flow 업데이트**: Google One AI Premium 이메일 구독
 
----
-
 ## 도구 조합 추천 워크플로우
 
 | 목적 | 추천 도구 조합 |
@@ -154,8 +138,6 @@ Reddit은 Veo 3 최신 팁, 결과물 공유, 질문/답변이 가장 활발한 
 | 음악 포함 뮤직비디오 | Suno AI (음악) + Veo 3 (영상) → Premiere |
 | 광고 크리에이티브 | Midjourney (이미지) → Veo 3 (영상) → CapCut (편집) |
 | 모바일 워크플로우 | Gemini(Veo 3) → CapCut 모바일 → 직접 업로드 |
-
----
 
 > 이 책의 내용은 2026년 3월 29일 기준입니다. AI 기술은 빠르게 변화하므로 공식 채널을 통해 최신 정보를 꾸준히 확인하세요.
 > 

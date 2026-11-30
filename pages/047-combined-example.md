@@ -1,7 +1,5 @@
 > **8요소를 합쳐 완성된 걸작을 만들어봅니다**
 
----
-
 ## 기준 예시: 절벽 위의 여성 탐정
 
 ### 프롬프트 분해 분석
@@ -38,8 +36,6 @@ her controlled steady breathing, distant foghorn wail]
 | 환경 | storm-battered coastal cliffs, a distant lighthouse, distant sea |
 | 색상 팔레트 | muted slate grey and deep blue with warm amber from lighthouse |
 
----
-
 ## 추가 완성 프롬프트 예시 3개
 
 ### 예시 1: 달빛 속 검사 (판타지)
@@ -71,8 +67,6 @@ with warm gold from the pulsating runes.
 [Audio: gentle wind through ancient stones,
 distant owl, the humming resonance of the magical blade]
 ```
-
----
 
 ### 예시 2: 도시 속 빅풋 (코미디 바이럴)
 
@@ -106,8 +100,6 @@ Bigfoot muttering quietly in confusion,
 tourist saying "honey, is that...?"]
 ```
 
----
-
 ### 예시 3: 향수 광고 (제품 광고)
 
 **8요소 계획:**
@@ -140,8 +132,6 @@ the gentle sound of the stopper being lifted,
 an almost imperceptible whisper of petals falling]
 ```
 
----
-
 ## 이제 직접 만들어보세요
 
 다음 주제로 8요소 공식을 직접 채워보세요.
@@ -160,8 +150,6 @@ an almost imperceptible whisper of petals falling]
 | 색상 팔레트 | ? |
 
 8칸을 채우고 나면 그것을 이어서 하나의 프롬프트로 작성하고, 실제로 Veo 3에 입력해보세요!
-
----
 
 ## 8요소 공식 마스터 체크리스트
 
