@@ -1,20 +1,23 @@
 name: wikidocs-pdf-tex-hardening
+# 위키독스 전자책 PDF 조판(xelatex) 안전화 — 수동 실행 전용
+#   1) 코드블록 밖 이모지 제거(헤딩/목차 위험)  2) 수평선(---) 제거  3) 헤딩 위아래 빈 줄 보장
+#   4) 헤딩 안 `_ $ ^` 식별자를 인라인코드로 감싸기
+# 사용법: Actions 탭 → 이 워크플로 → Run workflow
 on:
   workflow_dispatch:
-  permissions:
-    contents: write
-    jobs:
-      harden:
-          runs-on: ubuntu-latest
-              steps:
-                    - uses: actions/checkout@v4
-                          - name: Harden markdown for xelatex
-                                  run: python3 fix_pdf_tex.py . --write
-                                        - name: Commit and push
-                                                run: |
-                                                          git config user.name AI_Innovation_Studio
-                                                                    git config user.email leemanrank@gmail.com
-                                                                              git add -A
-                                                                                        git commit -m "전자책 PDF 조판 안전화: 이모지 제거, 수평선 제거, 헤딩 빈 줄 보장" || echo "no changes"
-                                                                                                  git push
-                                                                                                  
+permissions:
+  contents: write
+jobs:
+  harden:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Harden markdown for xelatex
+        run: python3 fix_pdf_tex.py . --write
+      - name: Commit and push
+        run: |
+          git config user.name AI_Innovation_Studio
+          git config user.email leemanrank@gmail.com
+          git add -A
+          git commit -m "전자책 PDF 조판 안전화: 이모지·수평선 제거, 헤딩 빈 줄 보장, _ $ ^ 식별자 인라인코드화" || echo "no changes"
+          git push
